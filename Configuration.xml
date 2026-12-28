@@ -650,6 +650,10 @@
 			<SessionParameter>ВсеУзлыОбменаТорговляБухгалтерия</SessionParameter>
 			<SessionParameter>ГраницыЗапретаИзмененияДанных</SessionParameter>
 			<SessionParameter>ГруппыТекущегоПользователя</SessionParameter>
+			<SessionParameter>СкладыДляРасхода</SessionParameter>
+			<SessionParameter>СкладыДляПоступления</SessionParameter>
+			<SessionParameter>ДоступныеСклады</SessionParameter>
+			<SessionParameter>ВидимыеСклады</SessionParameter>
 			<SessionParameter>ДатаОбновленияПовторноИспользуемыхЗначенийМРО</SessionParameter>
 			<SessionParameter>ИспользованиеРИБ</SessionParameter>
 			<SessionParameter>ИспользоватьОграниченияПравДоступаНаУровнеЗаписей</SessionParameter>

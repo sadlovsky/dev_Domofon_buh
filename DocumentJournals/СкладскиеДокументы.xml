@@ -74,6 +74,26 @@
 					</References>
 				</Properties>
 			</Column>
+			<Column uuid="ebb4d358-b4d9-4b93-b508-91a960466063">
+				<Properties>
+					<Name>СкладПолучатель</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склад-получатель</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Склад-отримувач</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Indexing>Index</Indexing>
+					<References>
+						<xr:Item xsi:type="xr:MDObjectRef">Document.ПеремещениеТоваров.Attribute.СкладПолучатель</xr:Item>
+					</References>
+				</Properties>
+			</Column>
 			<Column uuid="ea3a0468-9a87-4af8-a87f-c783be6502a3">
 				<Properties>
 					<Name>Организация</Name>

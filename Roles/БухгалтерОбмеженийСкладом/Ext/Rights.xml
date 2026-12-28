@@ -100,17 +100,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.КарточкаСубконтоХозрасчетный</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.УнифицированнаяФормаП50</name>
 		<right>
 			<name>Read</name>
@@ -203,37 +192,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -659,31 +643,20 @@
 		</right>
 	</object>
 	<object>
-		<name>DataProcessor.ВводНачальныхОстатков</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>DocumentJournal.ПроизводственныеДокументы</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И (НЕ ТекущаяТаблица.Ссылка ССЫЛКА Документ.ТребованиеНакладная
+		ИЛИ ВЫРАЗИТЬ(ТекущаяТаблица.Ссылка КАК Документ.ТребованиеНакладная).Склад В (&amp;ДоступныеСклады))
+	И (НЕ ТекущаяТаблица.Ссылка ССЫЛКА Документ.ОтчетПроизводстваЗаСмену
+		ИЛИ ВЫРАЗИТЬ(ТекущаяТаблица.Ссылка КАК Документ.ОтчетПроизводстваЗаСмену).Склад В (&amp;ДоступныеСклады))
+	И (НЕ ТекущаяТаблица.Ссылка ССЫЛКА Документ.ПоступлениеИзПереработки
+		ИЛИ ВЫРАЗИТЬ(ТекущаяТаблица.Ссылка КАК Документ.ПоступлениеИзПереработки).Склад В (&amp;ДоступныеСклады))
+	И (НЕ ТекущаяТаблица.Ссылка ССЫЛКА Документ.ПередачаТоваров
+		ИЛИ ВЫРАЗИТЬ(ТекущаяТаблица.Ссылка КАК Документ.ПередачаТоваров).Склад В (&amp;ДоступныеСклады))</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -1005,17 +978,6 @@
 		</right>
 	</object>
 	<object>
-		<name>DataProcessor.БухгалтерскиеИтоги</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.УдалитьВводНачальныхОстатковПоЗарплате</name>
 		<right>
 			<name>Read</name>
@@ -1220,17 +1182,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.ОборотноСальдоваяВедомостьНалоговый</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.УстановкаЦенНоменклатуры</name>
 		<right>
 			<name>Read</name>
@@ -1311,37 +1262,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -1569,37 +1515,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -1831,18 +1772,6 @@
 			<restrictionByCondition>
 				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
 			</restrictionByCondition>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>TotalsControl</name>
-			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -2354,17 +2283,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.ОборотноСальдоваяВедомость</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Report.ДинамикаЗадолженностиПоставщикам</name>
 		<right>
 			<name>Use</name>
@@ -2686,17 +2604,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.ОборотноСальдоваяВедомостьХозрасчетный</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.СоответствиеОбъектовДляОбмена</name>
 		<right>
 			<name>Read</name>
@@ -2843,17 +2750,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.ОборотыСчетаНалоговый</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.СкладДляОбменаДаннымиСУТ</name>
 		<right>
 			<name>Read</name>
@@ -2982,37 +2878,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -3200,37 +3091,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение3("Организация","СкладОтправитель","СкладПолучатель")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И (ТекущаяТаблица.СкладОтправитель В (&amp;ДоступныеСклады) ИЛИ ТекущаяТаблица.СкладПолучатель В (&amp;ДоступныеСклады))</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись3("Организация","СкладОтправитель","СкладПолучатель")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.СкладОтправитель В (&amp;СкладыДляРасхода) И ТекущаяТаблица.СкладПолучатель В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись3("Организация","СкладОтправитель","СкладПолучатель")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.СкладОтправитель В (&amp;СкладыДляРасхода) И ТекущаяТаблица.СкладПолучатель В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись3("Организация","СкладОтправитель","СкладПолучатель")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.СкладОтправитель В (&amp;СкладыДляРасхода) И ТекущаяТаблица.СкладПолучатель В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -3609,56 +3495,12 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение2("","Ссылка")</condition>
+				<condition>ТекущаяТаблица ИЗ #ТекущаяТаблица КАК ТекущаяТаблица
+ГДЕ ТекущаяТаблица.Ссылка В (&amp;ВидимыеСклады)</condition>
 			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>Code</field>
-				<field>DataVersion</field>
-				<field>DeletionMark</field>
-				<field>Description</field>
-				<field>Predefined</field>
-				<field>Ref</field>
-				<field>ВидСклада</field>
-				<condition/>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>Insert</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Update</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись2("","Ссылка")</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>Delete</name>
-			<value>true</value>
 		</right>
 		<right>
 			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveInsert</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveSetDeletionMark</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveClearDeletionMark</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveDeleteMarked</name>
 			<value>true</value>
 		</right>
 		<right>
@@ -3759,17 +3601,6 @@
 		</right>
 		<right>
 			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Report.ДвиженияДокумента</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -4121,17 +3952,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.ДиаграммаХозрасчетный</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Report.РегламентированныйОтчетСборЗаЗагрязнение</name>
 		<right>
 			<name>Use</name>
@@ -4475,37 +4295,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления) И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления) И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления) И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -4709,17 +4524,6 @@
 		</right>
 	</object>
 	<object>
-		<name>DataProcessor.НастройкаПравДоступа</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.ЦеныНоменклатуры</name>
 		<right>
 			<name>Read</name>
@@ -4799,17 +4603,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.ОтчетПоПроводкамНалоговый</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.УчетнаяПолитикаОрганизаций</name>
 		<right>
 			<name>Read</name>
@@ -4832,81 +4625,6 @@
 		</right>
 		<right>
 			<name>TotalsControl</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Document.КорректировкаЗаписейРегистров</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Insert</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Update</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Delete</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Posting</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>UndoPosting</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveInsert</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveDelete</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveSetDeletionMark</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveClearDeletionMark</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveDeleteMarked</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractivePosting</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractivePostingRegular</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveUndoPosting</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveChangeOfPosted</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -4969,83 +4687,6 @@
 				<field>Ref</field>
 				<condition/>
 			</restrictionByCondition>
-		</right>
-		<right>
-			<name>Insert</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>Update</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>Delete</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>Posting</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>UndoPosting</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveInsert</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveDelete</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveSetDeletionMark</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveClearDeletionMark</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveDeleteMarked</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractivePosting</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractivePostingRegular</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveUndoPosting</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveChangeOfPosted</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -5282,17 +4923,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.УниверсальныйОтчетПоМетаданным</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.КодыОрганизации</name>
 		<right>
 			<name>Read</name>
@@ -5421,18 +5051,35 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.ОтчетОстаткиИОбороты</name>
+		<name>SessionParameter.ГруппыТекущегоПользователя</name>
 		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
+			<name>Get</name>
 			<value>true</value>
 		</right>
 	</object>
 	<object>
-		<name>SessionParameter.ГруппыТекущегоПользователя</name>
+		<name>SessionParameter.СкладыДляРасхода</name>
+		<right>
+			<name>Get</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>SessionParameter.СкладыДляПоступления</name>
+		<right>
+			<name>Get</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>SessionParameter.ДоступныеСклады</name>
+		<right>
+			<name>Get</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>SessionParameter.ВидимыеСклады</name>
 		<right>
 			<name>Get</name>
 			<value>true</value>
@@ -5943,37 +5590,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение2("Организация","Склад")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись2("Организация","Склад")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись2("Организация","Склад")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись2("Организация","Склад")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -6402,37 +6044,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления) И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления) И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления) И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -6630,17 +6267,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.ОборотноСальдоваяВедомостьПоСчетуНалоговый</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.РегламентированныйОтчет</name>
 		<right>
 			<name>Read</name>
@@ -6741,15 +6367,13 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И (НЕ ТекущаяТаблица.Ссылка ССЫЛКА Документ.СчетНаОплатуПокупателю
+		ИЛИ ВЫРАЗИТЬ(ТекущаяТаблица.Ссылка КАК Документ.СчетНаОплатуПокупателю).Склад В (&amp;ДоступныеСклады))
+	И (НЕ ТекущаяТаблица.Ссылка ССЫЛКА Документ.РеализацияТоваровУслуг
+		ИЛИ ВЫРАЗИТЬ(ТекущаяТаблица.Ссылка КАК Документ.РеализацияТоваровУслуг).Склад В (&amp;ДоступныеСклады))
+	И (НЕ ТекущаяТаблица.Ссылка ССЫЛКА Документ.ВозвратТоваровОтПокупателя
+		ИЛИ ВЫРАЗИТЬ(ТекущаяТаблица.Ссылка КАК Документ.ВозвратТоваровОтПокупателя).Склад В (&amp;ДоступныеСклады))</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -6848,17 +6472,6 @@
 		</right>
 		<right>
 			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Report.КарточкаСчета</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -7521,15 +7134,11 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И (НЕ ТекущаяТаблица.Ссылка ССЫЛКА Документ.ВозвратТоваровПоставщику
+		ИЛИ ВЫРАЗИТЬ(ТекущаяТаблица.Ссылка КАК Документ.ВозвратТоваровПоставщику).Склад В (&amp;ДоступныеСклады))
+	И (НЕ ТекущаяТаблица.Ссылка ССЫЛКА Документ.ПоступлениеТоваровУслуг
+		ИЛИ ВЫРАЗИТЬ(ТекущаяТаблица.Ссылка КАК Документ.ПоступлениеТоваровУслуг).Склад В (&amp;ДоступныеСклады))</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -7561,37 +7170,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -7988,17 +7592,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.КарточкаСчетаХозрасчетный</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>SessionParameter.ВсеУзлыОбменаПоОрганизациям</name>
 		<right>
 			<name>Get</name>
@@ -8314,37 +7907,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение2("Организация","Склад")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись2("Организация","Склад")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись2("Организация","Склад")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись2("Организация","Склад")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -8401,28 +7989,6 @@
 		</right>
 		<right>
 			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>DataProcessor.КонсольОтчетов</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Report.ОборотыМеждуСубконтоХозрасчетный</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -8502,53 +8068,37 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.АнализСчетаНалоговый</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ПередачаОборудованияВМонтаж</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -8659,28 +8209,6 @@
 		</right>
 		<right>
 			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>DocumentJournal.ЖурналОпераций</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -9106,37 +8634,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -9260,37 +8783,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления) И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления) И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления) И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -10163,17 +9681,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.ТехнологическийАнализБухгалтерскогоУчета</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Subsystem.УниверсальныеМеханизмы.Subsystem.ПредупреждениеОРазницеВоВремениССервером</name>
 		<right>
 			<name>View</name>
@@ -10451,17 +9958,6 @@
 		</right>
 	</object>
 	<object>
-		<name>DataProcessor.КорректировкаДвижений</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.НастройкаПрограммы</name>
 		<right>
 			<name>View</name>
@@ -10488,17 +9984,6 @@
 		</right>
 		<right>
 			<name>TotalsControl</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Report.ОборотыСчета</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -10947,17 +10432,6 @@
 		</right>
 	</object>
 	<object>
-		<name>DataProcessor.ЭкспрессПроверкаВеденияУчета</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.БиологическиеАктивы</name>
 		<right>
 			<name>Read</name>
@@ -11331,17 +10805,6 @@
 		</right>
 		<right>
 			<name>TotalsControl</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Report.КарточкаСчетаНалоговый</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -11743,15 +11206,9 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И (НЕ ТекущаяТаблица.Ссылка ССЫЛКА Документ.ПередачаМалоценныхАктивовВЭксплуатацию
+		ИЛИ ВЫРАЗИТЬ(ТекущаяТаблица.Ссылка КАК Документ.ПередачаМалоценныхАктивовВЭксплуатацию).Склад В (&amp;ДоступныеСклады))</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -12147,15 +11604,8 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И (ТекущаяТаблица.Склад В (&amp;ДоступныеСклады) ИЛИ ТекущаяТаблица.СкладПолучатель В (&amp;ДоступныеСклады))</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -12248,18 +11698,6 @@
 				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
 			</restrictionByCondition>
 		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>TotalsControl</name>
-			<value>true</value>
-		</right>
 	</object>
 	<object>
 		<name>Document.ОтчетПроизводстваЗаСмену</name>
@@ -12267,37 +11705,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления) И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления) И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления) И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -12371,54 +11804,11 @@
 			<value>true</value>
 		</right>
 		<right>
-			<name>Insert</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Update</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Delete</name>
-			<value>true</value>
-		</right>
-		<right>
 			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveInsert</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveSetDeletionMark</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveClearDeletionMark</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveDeleteMarked</name>
 			<value>true</value>
 		</right>
 		<right>
 			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Report.КарточкаСубконто</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -12779,17 +12169,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.АнализСчета</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Subsystem.УниверсальныеМеханизмы</name>
 		<right>
 			<name>View</name>
@@ -12867,17 +12246,6 @@
 		</right>
 		<right>
 			<name>Edit</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Report.ОборотноСальдоваяВедомостьПоСчетуХозрасчетный</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -13323,83 +12691,6 @@
 				<condition/>
 			</restrictionByCondition>
 		</right>
-		<right>
-			<name>Insert</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>Update</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>Delete</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
-			<name>Posting</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>UndoPosting</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveInsert</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveDelete</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveSetDeletionMark</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveClearDeletionMark</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveDeleteMarked</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractivePosting</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractivePostingRegular</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveUndoPosting</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveChangeOfPosted</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InputByString</name>
-			<value>true</value>
-		</right>
 	</object>
 	<object>
 		<name>Subsystem.НалоговыйУчет.Subsystem.ЕдиныйНалог</name>
@@ -13477,17 +12768,6 @@
 	</object>
 	<object>
 		<name>CommonForm.ФормаРаботыСоСпискомЗначений</name>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Report.СводныеПроводки</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
 		<right>
 			<name>View</name>
 			<value>true</value>
@@ -13702,15 +12982,9 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И (НЕ ТекущаяТаблица.Ссылка ССЫЛКА Документ.ВводВЭксплуатациюОС
+		ИЛИ ВЫРАЗИТЬ(ТекущаяТаблица.Ссылка КАК Документ.ВводВЭксплуатациюОС).Склад В (&amp;ДоступныеСклады))</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -14227,17 +13501,6 @@
 		</right>
 	</object>
 	<object>
-		<name>DataProcessor.СписокПользователейБД</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.СписокСтатейЗатратВключенныхВБазуРаспределенияКосвенныхРасходов</name>
 		<right>
 			<name>Read</name>
@@ -14373,37 +13636,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -14571,17 +13829,6 @@
 	</object>
 	<object>
 		<name>DataProcessor.ПросмотрТаблицыЗначений</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Report.КарточкаСубконтоНалоговый</name>
 		<right>
 			<name>Use</name>
 			<value>true</value>
@@ -14976,17 +14223,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.ОборотыСчетаХозрасчетный</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ФизическиеЛица</name>
 		<right>
 			<name>Read</name>
@@ -15226,17 +14462,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.АнализСчетаХозрасчетный</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>AccumulationRegister.РеализованныеТоварыКомитентов</name>
 		<right>
 			<name>Read</name>
@@ -15271,37 +14496,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -16028,37 +15248,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -16379,17 +15594,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.ОтчетПоПроводкам</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ДоходыБудущихПериодов</name>
 		<right>
 			<name>Read</name>
@@ -16547,28 +15751,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.ОборотыМеждуСубконто</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Report.ОборотноСальдоваяВедомостьПоСчету</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>InformationRegister.СчетчикиВыгрузок</name>
 		<right>
 			<name>Read</name>
@@ -16692,17 +15874,6 @@
 		</right>
 		<right>
 			<name>TotalsControl</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Report.ОборотыМеждуСубконтоНалоговый</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -17067,17 +16238,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.СводныеПроводкиХозрасчетный</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.УстановкаКоэффициентаПропорциональногоОтнесенияНДСНаКредит</name>
 		<right>
 			<name>Read</name>
@@ -17186,37 +16346,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -17469,17 +16624,6 @@
 		</right>
 		<right>
 			<name>InputByString</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Report.ТоварныйОтчет</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -18044,30 +17188,11 @@
 			<value>true</value>
 		</right>
 		<right>
-			<name>Update</name>
-			<value>true</value>
-			<restrictionByCondition>
-				<condition>ГДЕ Ссылка = &amp;ТекущийПользователь</condition>
-			</restrictionByCondition>
-		</right>
-		<right>
 			<name>View</name>
 			<value>true</value>
 		</right>
 		<right>
 			<name>InteractiveInsert</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveSetDeletionMark</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>InteractiveClearDeletionMark</name>
 			<value>true</value>
 		</right>
 		<right>
@@ -18672,17 +17797,6 @@
 		</right>
 	</object>
 	<object>
-		<name>DataProcessor.УниверсальныйЖурналДокументов</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>ExchangePlan.ОбменУправлениеТорговлейБухгалтерияФоновый</name>
 		<right>
 			<name>Read</name>
@@ -18703,15 +17817,9 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И (НЕ ТекущаяТаблица.Ссылка ССЫЛКА Документ.ИзменениеНалоговогоНазначенияЗапасов
+		ИЛИ ВЫРАЗИТЬ(ТекущаяТаблица.Ссылка КАК Документ.ИзменениеНалоговогоНазначенияЗапасов).Склад В (&amp;ДоступныеСклады))</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -19161,17 +18269,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.ОборотныеСредства</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ИзменениеНалоговогоНазначенияОС</name>
 		<right>
 			<name>Read</name>
@@ -19335,17 +18432,6 @@
 		</right>
 		<right>
 			<name>TotalsControl</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Report.АнализСубконто</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -19867,17 +18953,6 @@
 		</right>
 	</object>
 	<object>
-		<name>DataProcessor.ОбменДаннымиXML</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>DataProcessor.ПомощникНастройкиОбменаДаннымиСРозницей</name>
 		<right>
 			<name>Use</name>
@@ -20287,17 +19362,6 @@
 		</right>
 	</object>
 	<object>
-		<name>DataProcessor.ГрупповаяОбработкаСправочниковИДокументов</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>SessionParameter.ПрефиксУзлаРаспределеннойИнформационнойБазы</name>
 		<right>
 			<name>Get</name>
@@ -20463,17 +19527,6 @@
 		</right>
 		<right>
 			<name>TotalsControl</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Report.АнализСубконтоХозрасчетный</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -21154,17 +20207,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.ГлавнаяКнигаХозрасчетный</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Subsystem.РегламентированнаяОтчетность.Subsystem.БухгалтерскаяОтчетность</name>
 		<right>
 			<name>View</name>
@@ -21387,10 +20429,6 @@
 			<value>true</value>
 		</right>
 		<right>
-			<name>TechnicalSpecialistMode</name>
-			<value>true</value>
-		</right>
-		<right>
 			<name>MainWindowModeNormal</name>
 			<value>true</value>
 		</right>
@@ -21419,22 +20457,7 @@
 			<value>true</value>
 		</right>
 		<right>
-			<name>InteractiveOpenExtReports</name>
-			<value>true</value>
-		</right>
-		<right>
 			<name>Output</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Report.АнализСубконтоНалоговый</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -21743,17 +20766,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.ОтчетСписокКроссТаблица</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.УвольнениеИзОрганизаций</name>
 		<right>
 			<name>Read</name>
@@ -22008,17 +21020,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.ШахматнаяВедомостьХозрасчетный</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Report.ОжидаемыйИПодтвержденныйНДСПриобретений</name>
 		<right>
 			<name>Use</name>
@@ -22189,37 +21190,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления) И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления) И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления) И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -22512,37 +21508,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляРасхода)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -23047,17 +22038,6 @@
 	</object>
 	<object>
 		<name>Report.КассоваяКнига</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>Report.ОтчетПоПроводкамХозрасчетный</name>
 		<right>
 			<name>Use</name>
 			<value>true</value>
@@ -24145,37 +23125,32 @@
 			<name>Read</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЧтение("Организация")</condition>
-			</restrictionByCondition>
-			<restrictionByCondition>
-				<field>DataVersion</field>
-				<field>Date</field>
-				<field>DeletionMark</field>
-				<field>Number</field>
-				<field>Posted</field>
-				<field>Ref</field>
-				<condition/>
+				<condition>#ОсновноеУсловиеЧтение("Организация")
+	И ТекущаяТаблица.Склад В (&amp;ДоступныеСклады)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Delete</name>
 			<value>true</value>
 			<restrictionByCondition>
-				<condition>#ОсновноеУсловиеЗапись("Организация")</condition>
+				<condition>#ОсновноеУсловиеЗапись("Организация")
+	И ТекущаяТаблица.Склад В (&amp;СкладыДляПоступления)</condition>
 			</restrictionByCondition>
 		</right>
 		<right>
@@ -24326,17 +23301,6 @@
 		</right>
 		<right>
 			<name>TotalsControl</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>DataProcessor.УниверсальныйОбменДаннымиXML</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -24591,36 +23555,6 @@
 			И НастройкиПравДоступаПользователей.Запись = ИСТИНА))        </condition>
 	</restrictionTemplate>
 	<restrictionTemplate>
-		<name>ОсновноеУсловиеЗапись2</name>
-		<condition>ТекущаяТаблица ИЗ #ТекущаяТаблица КАК ТекущаяТаблица        
-ГДЕ ((НЕ &amp;ИспользоватьОграниченияПравДоступаНаУровнеЗаписей)
-	ИЛИ 1 В
-		(ВЫБРАТЬ ПЕРВЫЕ 1
-			1
-		ИЗ
-			РегистрСведений.НастройкиПравДоступаПользователей КАК НастройкиПравДоступаПользователей
-		ГДЕ
-			((ТекущаяТаблица.#Параметр(2) = (НастройкиПравДоступаПользователей.ОбъектДоступа)) ИЛИ (ТекущаяТаблица.#Параметр(2).Родитель = (НастройкиПравДоступаПользователей.ОбъектДоступа)) ИЛИ (ТекущаяТаблица.#Параметр(2).Родитель.Родитель = (НастройкиПравДоступаПользователей.ОбъектДоступа)))
-			И НастройкиПравДоступаПользователей.ВидОбъектаДоступа = ЗНАЧЕНИЕ(Перечисление.ВидыОбъектовДоступа.Склади)
-			И НастройкиПравДоступаПользователей.Пользователь В (&amp;ГруппыТекущегоПользователя)
-			И НастройкиПравДоступаПользователей.Запись = ИСТИНА))        </condition>
-	</restrictionTemplate>
-	<restrictionTemplate>
-		<name>ОсновноеУсловиеЗапись3</name>
-		<condition>ТекущаяТаблица ИЗ #ТекущаяТаблица КАК ТекущаяТаблица        
-ГДЕ ((НЕ &amp;ИспользоватьОграниченияПравДоступаНаУровнеЗаписей)
-	ИЛИ 1 В
-		(ВЫБРАТЬ ПЕРВЫЕ 1
-			1
-		ИЗ
-			РегистрСведений.НастройкиПравДоступаПользователей КАК НастройкиПравДоступаПользователей
-		ГДЕ
-			((ТекущаяТаблица.#Параметр(2) = (НастройкиПравДоступаПользователей.ОбъектДоступа)) ИЛИ (ТекущаяТаблица.#Параметр(2).Родитель = (НастройкиПравДоступаПользователей.ОбъектДоступа)) ИЛИ (ТекущаяТаблица.#Параметр(2).Родитель.Родитель = (НастройкиПравДоступаПользователей.ОбъектДоступа)) ИЛИ (ТекущаяТаблица.#Параметр(3) = (НастройкиПравДоступаПользователей.ОбъектДоступа)) ИЛИ (ТекущаяТаблица.#Параметр(3).Родитель = (НастройкиПравДоступаПользователей.ОбъектДоступа)) ИЛИ (ТекущаяТаблица.#Параметр(3).Родитель.Родитель = (НастройкиПравДоступаПользователей.ОбъектДоступа)))
-			И НастройкиПравДоступаПользователей.ВидОбъектаДоступа = ЗНАЧЕНИЕ(Перечисление.ВидыОбъектовДоступа.Склади)
-			И НастройкиПравДоступаПользователей.Пользователь В (&amp;ГруппыТекущегоПользователя)
-			И НастройкиПравДоступаПользователей.Запись = ИСТИНА))        </condition>
-	</restrictionTemplate>
-	<restrictionTemplate>
 		<name>ОсновноеУсловиеЧтение</name>
 		<condition>ТекущаяТаблица ИЗ #ТекущаяТаблица КАК ТекущаяТаблица        
 ГДЕ ((НЕ &amp;ИспользоватьОграниченияПравДоступаНаУровнеЗаписей)
@@ -24632,34 +23566,6 @@
 		ГДЕ
 		ТекущаяТаблица.#Параметр(1) = НастройкиПравДоступаПользователей.ОбъектДоступа
 			И НастройкиПравДоступаПользователей.ВидОбъектаДоступа = ЗНАЧЕНИЕ(Перечисление.ВидыОбъектовДоступа.Организации)  
-			И НастройкиПравДоступаПользователей.Пользователь В (&amp;ГруппыТекущегоПользователя)))                </condition>
-	</restrictionTemplate>
-	<restrictionTemplate>
-		<name>ОсновноеУсловиеЧтение2</name>
-		<condition>ТекущаяТаблица ИЗ #ТекущаяТаблица КАК ТекущаяТаблица        
-ГДЕ ((НЕ &amp;ИспользоватьОграниченияПравДоступаНаУровнеЗаписей)
-	ИЛИ 1 В
-		(ВЫБРАТЬ ПЕРВЫЕ 1
-			1
-		ИЗ
-			РегистрСведений.НастройкиПравДоступаПользователей КАК НастройкиПравДоступаПользователей
-		ГДЕ
-		(((ТекущаяТаблица.#Параметр(2) = НастройкиПравДоступаПользователей.ОбъектДоступа) ИЛИ (ТекущаяТаблица.#Параметр(2).Родитель = НастройкиПравДоступаПользователей.ОбъектДоступа)  ИЛИ (ТекущаяТаблица.#Параметр(2).Родитель.Родитель = НастройкиПравДоступаПользователей.ОбъектДоступа))
-			И НастройкиПравДоступаПользователей.ВидОбъектаДоступа = ЗНАЧЕНИЕ(Перечисление.ВидыОбъектовДоступа.Склади)) 
-			И НастройкиПравДоступаПользователей.Пользователь В (&amp;ГруппыТекущегоПользователя)))                </condition>
-	</restrictionTemplate>
-	<restrictionTemplate>
-		<name>ОсновноеУсловиеЧтение3</name>
-		<condition>ТекущаяТаблица ИЗ #ТекущаяТаблица КАК ТекущаяТаблица        
-ГДЕ ((НЕ &amp;ИспользоватьОграниченияПравДоступаНаУровнеЗаписей)
-	ИЛИ 1 В
-		(ВЫБРАТЬ ПЕРВЫЕ 1
-			1
-		ИЗ
-			РегистрСведений.НастройкиПравДоступаПользователей КАК НастройкиПравДоступаПользователей
-		ГДЕ
-		((ТекущаяТаблица.#Параметр(2) = (НастройкиПравДоступаПользователей.ОбъектДоступа)) ИЛИ (ТекущаяТаблица.#Параметр(2).Родитель = (НастройкиПравДоступаПользователей.ОбъектДоступа)) ИЛИ (ТекущаяТаблица.#Параметр(2).Родитель.Родитель = (НастройкиПравДоступаПользователей.ОбъектДоступа)) ИЛИ (ТекущаяТаблица.#Параметр(3) = (НастройкиПравДоступаПользователей.ОбъектДоступа)) ИЛИ (ТекущаяТаблица.#Параметр(3).Родитель = (НастройкиПравДоступаПользователей.ОбъектДоступа)) ИЛИ (ТекущаяТаблица.#Параметр(3).Родитель.Родитель = (НастройкиПравДоступаПользователей.ОбъектДоступа)))
-			И НастройкиПравДоступаПользователей.ВидОбъектаДоступа = ЗНАЧЕНИЕ(Перечисление.ВидыОбъектовДоступа.Склади)
 			И НастройкиПравДоступаПользователей.Пользователь В (&amp;ГруппыТекущегоПользователя)))                </condition>
 	</restrictionTemplate>
 	<restrictionTemplate>

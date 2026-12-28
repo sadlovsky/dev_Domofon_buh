@@ -11923,6 +11923,7 @@
 			<Metadata name="DocumentJournal.СкладскиеДокументы.Column.Ответственный" id="7545d0e3-7032-4792-ac9f-2ce7caf9d506"/>
 			<Metadata name="DocumentJournal.СкладскиеДокументы.Column.Комментарий" id="7683ddc6-0cce-4847-8fa8-04b2dec885be"/>
 			<Metadata name="DocumentJournal.СкладскиеДокументы.Column.Склад" id="d9759968-429b-4221-9a75-4b9f037a6c73"/>
+			<Metadata name="DocumentJournal.СкладскиеДокументы.Column.СкладПолучатель" id="ebb4d358-b4d9-4b93-b508-91a960466063"/>
 			<Metadata name="DocumentJournal.СкладскиеДокументы.Column.Организация" id="ea3a0468-9a87-4af8-a87f-c783be6502a3"/>
 		</Metadata>
 		<Metadata name="DocumentJournal.СкладскиеДокументы.Form.ФормаСписка" id="d051c729-9eda-45b6-8953-d91e53c10679" configVersion="483fbaff96bbc743afeb2caa409946ee00000000"/>
@@ -13442,6 +13443,8 @@
 			<Metadata name="InformationRegister.НастройкиПравДоступаПользователей.Dimension.ВидОбъектаДоступа" id="70aeb463-fcb0-4d22-9ae7-ab1f3125bfa5"/>
 			<Metadata name="InformationRegister.НастройкиПравДоступаПользователей.Dimension.ВладелецПравДоступа" id="ae9876de-eb66-4838-8e3d-4f859ea3f3df"/>
 			<Metadata name="InformationRegister.НастройкиПравДоступаПользователей.Resource.Запись" id="bedf535f-aef8-4c3e-b8f5-597721bf3b63"/>
+			<Metadata name="InformationRegister.НастройкиПравДоступаПользователей.Resource.РасходСоСклада" id="d37720fe-802b-427e-bb31-ac01dc2389ba"/>
+			<Metadata name="InformationRegister.НастройкиПравДоступаПользователей.Resource.ПоступлениеНаСклад" id="c0593db7-b7ec-42ae-b31f-b06c84e4633f"/>
 			<Metadata name="InformationRegister.НастройкиПравДоступаПользователей.Dimension.ОбъектДоступа" id="cd7f65d9-9ed0-426d-8c53-2422800f0d7f"/>
 		</Metadata>
 		<Metadata name="InformationRegister.НастройкиПравДоступаПользователей.RecordSetModule" id="8a0c2fd4-7e3d-48da-a8f0-b841c3d17dcc.1" configVersion="d1061cdb8a91df47a929ffa1ec60964200000000"/>
@@ -18530,6 +18533,10 @@
 		<Metadata name="SessionParameter.ВсеУзлыОбменаТорговляБухгалтерия" id="78a51d21-7a1c-42b1-9a92-aee04ae0ca74" configVersion="a086b80b24b9c54ea096adb88d4d1ed900000000"/>
 		<Metadata name="SessionParameter.ГраницыЗапретаИзмененияДанных" id="81323c0c-c20b-4ea5-89a4-3d5ba77dead9" configVersion="db6c1793f9b94e42b5c814d902eeedff00000000"/>
 		<Metadata name="SessionParameter.ГруппыТекущегоПользователя" id="349c5f85-65e7-42ac-9403-294d157e9149" configVersion="f4bbe12b109cc3458a961b0b03ac3f2300000000"/>
+		<Metadata name="SessionParameter.СкладыДляРасхода" id="b8373e39-2138-4906-b267-cb9dbfd6d8f5" configVersion="0000000000000000000000000000000000000000"/>
+		<Metadata name="SessionParameter.СкладыДляПоступления" id="4caa28b8-3577-48e6-88a6-05a29e342599" configVersion="0000000000000000000000000000000000000000"/>
+		<Metadata name="SessionParameter.ДоступныеСклады" id="26d79bfc-f31d-49b0-88a0-03f297cfc787" configVersion="0000000000000000000000000000000000000000"/>
+		<Metadata name="SessionParameter.ВидимыеСклады" id="8290ab18-2466-4881-8967-3811a506fbdb" configVersion="0000000000000000000000000000000000000000"/>
 		<Metadata name="SessionParameter.ДатаОбновленияПовторноИспользуемыхЗначенийМРО" id="c3afd24f-93f0-4c70-a204-0723f0097282" configVersion="97e29af97bf59d4380467686b5879d8d00000000"/>
 		<Metadata name="SessionParameter.ИспользованиеРИБ" id="c04d27bb-12df-4073-a679-98c9c93ca2e7" configVersion="68adcee3dfc0d044895180a8e2a6a32300000000"/>
 		<Metadata name="SessionParameter.ИспользоватьОграниченияПравДоступаНаУровнеЗаписей" id="3319ecae-22e8-4206-8a94-92a5ff42e922" configVersion="f19b661f09ac924b9adba5f9a58ee69d00000000"/>
