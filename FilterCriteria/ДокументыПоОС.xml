@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.12">
+	<FilterCriterion uuid="b97e243b-e524-4b49-a464-c4b8ab5e4cbc">
+		<InternalInfo>
+			<xr:GeneratedType name="FilterCriterionManager.ДокументыПоОС" category="Manager">
+				<xr:TypeId>12b43fd4-ff53-45cc-9646-3d90102d47b8</xr:TypeId>
+				<xr:ValueId>26ac5404-ad6d-47c6-855a-ccee3535d4ac</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="FilterCriterionList.ДокументыПоОС" category="List">
+				<xr:TypeId>e604ac2c-f7b5-41da-8ab7-6b8de40bfbda</xr:TypeId>
+				<xr:ValueId>7005ec04-b3dc-4255-90f1-a5b6f8e107a1</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>ДокументыПоОС</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документы по ОС</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Документи по ОЗ</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ОсновныеСредства</v8:Type>
+			</Type>
+			<UseStandardCommands>false</UseStandardCommands>
+			<Content>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ВводВЭксплуатациюОС.TabularSection.ОС.Attribute.ОсновноеСредство</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.УдалитьВводНачальныхОстатковОС.TabularSection.ОС.Attribute.ОсновноеСредство</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ВыработкаОС.TabularSection.ОС.Attribute.ОсновноеСредство</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ИзменениеГрафиковАмортизацииОС.TabularSection.ОС.Attribute.ОсновноеСредство</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ИзменениеНалоговогоНазначенияОС.TabularSection.ОС.Attribute.ОсновноеСредство</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ИзменениеПараметровНачисленияАмортизацииОС.TabularSection.ОС.Attribute.ОсновноеСредство</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ИзменениеСостоянияОС.TabularSection.ОС.Attribute.ОсновноеСредство</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ИзменениеСпособовОтраженияРасходовПоАмортизацииОС.TabularSection.ОС.Attribute.ОсновноеСредство</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ИнвентаризацияОС.TabularSection.ОС.Attribute.ОсновноеСредство</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.МодернизацияОС.TabularSection.ОС.Attribute.ОсновноеСредство</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПередачаОС.TabularSection.ОС.Attribute.ОсновноеСредство</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПеремещениеОС.TabularSection.ОС.Attribute.ОсновноеСредство</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПодготовкаКПередачеОС.TabularSection.ОС.Attribute.ОсновноеСредство</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.УдалитьРемонтОС.TabularSection.ОС.Attribute.ОсновноеСредство</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.СписаниеОС.TabularSection.ОС.Attribute.ОсновноеСредство</xr:Item>
+			</Content>
+			<DefaultForm>FilterCriterion.ДокументыПоОС.Form.ФормаСписка</DefaultForm>
+			<AuxiliaryForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаСписка</Form>
+		</ChildObjects>
+	</FilterCriterion>
+</MetaDataObject>

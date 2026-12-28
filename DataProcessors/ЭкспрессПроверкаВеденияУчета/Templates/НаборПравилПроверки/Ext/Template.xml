@@ -1,0 +1,3555 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<document xmlns="http://v8.1c.ru/8.2/data/spreadsheet" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<languageSettings>
+		<currentLanguage>ru</currentLanguage>
+		<defaultLanguage>ru</defaultLanguage>
+		<languageInfo>
+			<id>ru</id>
+			<code>Русский</code>
+			<description>Русский</description>
+		</languageInfo>
+		<languageInfo>
+			<id>uk</id>
+			<code>Украинский</code>
+			<description>Украинский</description>
+		</languageInfo>
+	</languageSettings>
+	<columns>
+		<size>12</size>
+		<columnsItem>
+			<index>0</index>
+			<column>
+				<formatIndex>1</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>1</index>
+			<column>
+				<formatIndex>2</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>2</index>
+			<column>
+				<formatIndex>3</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>3</index>
+			<column>
+				<formatIndex>4</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>4</index>
+			<column>
+				<formatIndex>5</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>5</index>
+			<column>
+				<formatIndex>5</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>6</index>
+			<column>
+				<formatIndex>6</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>7</index>
+			<column>
+				<formatIndex>7</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>8</index>
+			<column>
+				<formatIndex>8</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>9</index>
+			<column>
+				<formatIndex>9</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>10</index>
+			<column>
+				<formatIndex>10</formatIndex>
+			</column>
+		</columnsItem>
+	</columns>
+	<columns>
+		<id>8934520c-492d-4814-a748-f532a6399b92</id>
+		<size>11</size>
+		<columnsItem>
+			<index>0</index>
+			<column>
+				<formatIndex>1</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>1</index>
+			<column>
+				<formatIndex>3</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>2</index>
+			<column>
+				<formatIndex>4</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>3</index>
+			<column>
+				<formatIndex>5</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>4</index>
+			<column>
+				<formatIndex>5</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>5</index>
+			<column>
+				<formatIndex>6</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>6</index>
+			<column>
+				<formatIndex>7</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>7</index>
+			<column>
+				<formatIndex>8</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>8</index>
+			<column>
+				<formatIndex>9</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>9</index>
+			<column>
+				<formatIndex>10</formatIndex>
+			</column>
+		</columnsItem>
+	</columns>
+	<rowsItem>
+		<index>0</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>11</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Проверки</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Перевірки</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>1</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<formatIndex>13</formatIndex>
+			<c>
+				<c>
+					<f>13</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Найменування</v8:content>
+						</v8:item>
+					</tl>
+					<note>
+						<drawingType>Text</drawingType>
+						<id>0</id>
+						<formatIndex>14</formatIndex>
+						<text>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Будет показано в отчете
+и при настройке</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Буде показано у звіті
+та при настроюванні</v8:content>
+							</v8:item>
+						</text>
+						<beginRow>1</beginRow>
+						<beginRowOffset>-21</beginRowOffset>
+						<endRow>1</endRow>
+						<endRowOffset>93</endRowOffset>
+						<beginColumn>1</beginColumn>
+						<beginColumnOffset>21</beginColumnOffset>
+						<endColumn>0</endColumn>
+						<endColumnOffset>405</endColumnOffset>
+						<autoSize>true</autoSize>
+						<pictureSize>Stretch</pictureSize>
+						<zOrder>0</zOrder>
+					</note>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Это группа</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Це група</v8:content>
+						</v8:item>
+					</tl>
+					<note>
+						<drawingType>Text</drawingType>
+						<id>0</id>
+						<formatIndex>14</formatIndex>
+						<text>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>1 - для разделов проверки,
+0 или пустое значение  - для 
+обычной проверки</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>1 - для розділів перевірки,
+0 або порожнє значення  - для 
+звичайної перевірки</v8:content>
+							</v8:item>
+						</text>
+						<beginRow>1</beginRow>
+						<beginRowOffset>-21</beginRowOffset>
+						<endRow>1</endRow>
+						<endRowOffset>135</endRowOffset>
+						<beginColumn>1</beginColumn>
+						<beginColumnOffset>21</beginColumnOffset>
+						<endColumn>1</endColumn>
+						<endColumnOffset>468</endColumnOffset>
+						<autoSize>true</autoSize>
+						<pictureSize>Stretch</pictureSize>
+						<zOrder>0</zOrder>
+					</note>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Предмет контроля</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Предмет контролю</v8:content>
+						</v8:item>
+					</tl>
+					<note>
+						<drawingType>Text</drawingType>
+						<id>0</id>
+						<formatIndex>14</formatIndex>
+						<text>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Показывается в отчете</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Показується у звіті</v8:content>
+							</v8:item>
+						</text>
+						<beginRow>1</beginRow>
+						<beginRowOffset>1788</beginRowOffset>
+						<endRow>1</endRow>
+						<endRowOffset>51</endRowOffset>
+						<beginColumn>1</beginColumn>
+						<beginColumnOffset>21</beginColumnOffset>
+						<endColumn>2</endColumn>
+						<endColumnOffset>387</endColumnOffset>
+						<autoSize>true</autoSize>
+						<pictureSize>Stretch</pictureSize>
+						<zOrder>0</zOrder>
+					</note>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>5</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комментарий для результата «Ошибок не обнаружено»</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Коментар для результату "Помилок не виявлене"</v8:content>
+						</v8:item>
+					</tl>
+					<note>
+						<drawingType>Text</drawingType>
+						<id>0</id>
+						<formatIndex>14</formatIndex>
+						<text>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Показывается в отчете
+Может быть переопределен
+в алгоритме проверки</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Показується у звіті
+Може бути перевизначений
+в алгоритмі перевірки</v8:content>
+							</v8:item>
+						</text>
+						<beginRow>1</beginRow>
+						<beginRowOffset>1275</beginRowOffset>
+						<endRow>1</endRow>
+						<endRowOffset>135</endRowOffset>
+						<beginColumn>1</beginColumn>
+						<beginColumnOffset>21</beginColumnOffset>
+						<endColumn>3</endColumn>
+						<endColumnOffset>450</endColumnOffset>
+						<autoSize>true</autoSize>
+						<pictureSize>Stretch</pictureSize>
+						<zOrder>0</zOrder>
+					</note>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комментарий для результата «Ошибка»</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Коментар для результату "Помилка"</v8:content>
+						</v8:item>
+					</tl>
+					<note>
+						<drawingType>Text</drawingType>
+						<id>0</id>
+						<formatIndex>14</formatIndex>
+						<text>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Показывается в отчете
+Может быть переопределен
+в алгоритме проверки</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Показується у звіті
+Може бути перевизначений
+в алгоритмі перевірки</v8:content>
+							</v8:item>
+						</text>
+						<beginRow>1</beginRow>
+						<beginRowOffset>492</beginRowOffset>
+						<endRow>1</endRow>
+						<endRowOffset>135</endRowOffset>
+						<beginColumn>1</beginColumn>
+						<beginColumnOffset>21</beginColumnOffset>
+						<endColumn>4</endColumn>
+						<endColumnOffset>450</endColumnOffset>
+						<autoSize>true</autoSize>
+						<pictureSize>Stretch</pictureSize>
+						<zOrder>0</zOrder>
+					</note>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комментарий для результата «Не выполнена»</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Коментар для результату "Не виконана"</v8:content>
+						</v8:item>
+					</tl>
+					<note>
+						<drawingType>Text</drawingType>
+						<id>0</id>
+						<formatIndex>14</formatIndex>
+						<text>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Показывается в отчете
+Как правило, определяется
+непосредственно
+в алгоритме проверки</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Показується у звіті
+Як правило, визначається
+безпосередньо
+в алгоритмі перевірки</v8:content>
+							</v8:item>
+						</text>
+						<beginRow>1</beginRow>
+						<beginRowOffset>84</beginRowOffset>
+						<endRow>1</endRow>
+						<endRowOffset>177</endRowOffset>
+						<beginColumn>1</beginColumn>
+						<beginColumnOffset>45</beginColumnOffset>
+						<endColumn>5</endColumn>
+						<endColumnOffset>444</endColumnOffset>
+						<autoSize>true</autoSize>
+						<pictureSize>Stretch</pictureSize>
+						<zOrder>0</zOrder>
+					</note>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Возможные причины ошибок</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Можливі причини помилок</v8:content>
+						</v8:item>
+					</tl>
+					<note>
+						<drawingType>Text</drawingType>
+						<id>0</id>
+						<formatIndex>14</formatIndex>
+						<text>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Показывается в отчете</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Показується у звіті</v8:content>
+							</v8:item>
+						</text>
+						<beginRow>1</beginRow>
+						<beginRowOffset>297</beginRowOffset>
+						<endRow>1</endRow>
+						<endRowOffset>51</endRowOffset>
+						<beginColumn>1</beginColumn>
+						<beginColumnOffset>15</beginColumnOffset>
+						<endColumn>6</endColumn>
+						<endColumnOffset>387</endColumnOffset>
+						<autoSize>true</autoSize>
+						<pictureSize>Stretch</pictureSize>
+						<zOrder>0</zOrder>
+					</note>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Рекомендации</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Рекомендації</v8:content>
+						</v8:item>
+					</tl>
+					<note>
+						<drawingType>Text</drawingType>
+						<id>0</id>
+						<formatIndex>14</formatIndex>
+						<text>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Показывается в отчете</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Показується у звіті</v8:content>
+							</v8:item>
+						</text>
+						<beginRow>1</beginRow>
+						<beginRowOffset>1788</beginRowOffset>
+						<endRow>1</endRow>
+						<endRowOffset>51</endRowOffset>
+						<beginColumn>1</beginColumn>
+						<beginColumnOffset>0</beginColumnOffset>
+						<endColumn>7</endColumn>
+						<endColumnOffset>387</endColumnOffset>
+						<autoSize>true</autoSize>
+						<pictureSize>Stretch</pictureSize>
+						<zOrder>0</zOrder>
+					</note>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>15</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текст алгоритма</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Текст алгоритму</v8:content>
+						</v8:item>
+					</tl>
+					<note>
+						<drawingType>Text</drawingType>
+						<id>0</id>
+						<formatIndex>14</formatIndex>
+						<text>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Если текст алгоритма пустой 
+или в графе "режим отладки" стоит 1,
+для проверки правила используется
+внутренняя процедура обработки
+ПроверитьПравило&lt;ИмяПравила&gt;</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Якщо текст алгоритму порожній 
+або в графі "режим налагодження" стоїть 1,
+для перевірки правила використовується
+внутрішня процедура обробки
+ПроверитьПравило&lt;ИмяПравила&gt;</v8:content>
+							</v8:item>
+						</text>
+						<beginRow>1</beginRow>
+						<beginRowOffset>-21</beginRowOffset>
+						<endRow>1</endRow>
+						<endRowOffset>219</endRowOffset>
+						<beginColumn>1</beginColumn>
+						<beginColumnOffset>21</beginColumnOffset>
+						<endColumn>8</endColumn>
+						<endColumnOffset>603</endColumnOffset>
+						<autoSize>true</autoSize>
+						<pictureSize>Stretch</pictureSize>
+						<zOrder>0</zOrder>
+					</note>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>15</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Режим отладки</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Режим налагодження</v8:content>
+						</v8:item>
+					</tl>
+					<note>
+						<drawingType>Text</drawingType>
+						<id>0</id>
+						<formatIndex>14</formatIndex>
+						<text>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Если 1 - текст алгоритма
+игнорируется и 
+для проверки правила используется
+внутренняя процедура обработки
+ПроверитьПравило&lt;ИмяПравила&gt;</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Якщо 1 - текст алгоритму
+ігнорується й 
+для перевірки правила використовується
+внутрішня процедура обробки
+ПроверитьПравило&lt;ИмяПравила&gt;</v8:content>
+							</v8:item>
+						</text>
+						<beginRow>1</beginRow>
+						<beginRowOffset>84</beginRowOffset>
+						<endRow>1</endRow>
+						<endRowOffset>219</endRowOffset>
+						<beginColumn>1</beginColumn>
+						<beginColumnOffset>21</beginColumnOffset>
+						<endColumn>9</endColumn>
+						<endColumnOffset>585</endColumnOffset>
+						<autoSize>true</autoSize>
+						<pictureSize>Stretch</pictureSize>
+						<zOrder>0</zOrder>
+					</note>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Откл.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відкл.</v8:content>
+						</v8:item>
+					</tl>
+					<note>
+						<drawingType>Text</drawingType>
+						<id>0</id>
+						<formatIndex>14</formatIndex>
+						<text>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Используется при отладке
+Если 1 - правило не загружается
+Для разделов игнорируется</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Використовується при налагодженні
+Якщо 1 - правило не завантажується
+Для розділів ігнорується</v8:content>
+							</v8:item>
+						</text>
+						<beginRow>1</beginRow>
+						<beginRowOffset>-21</beginRowOffset>
+						<endRow>1</endRow>
+						<endRowOffset>135</endRowOffset>
+						<beginColumn>1</beginColumn>
+						<beginColumnOffset>21</beginColumnOffset>
+						<endColumn>10</endColumn>
+						<endColumnOffset>525</endColumnOffset>
+						<autoSize>true</autoSize>
+						<pictureSize>Stretch</pictureSize>
+						<zOrder>0</zOrder>
+					</note>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>2</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<formatIndex>16</formatIndex>
+			<c>
+				<c>
+					<f>17</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Положения учетной политики</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Положення облікової політики</v8:content>
+						</v8:item>
+					</tl>
+					<note>
+						<drawingType>Text</drawingType>
+						<id>0</id>
+						<formatIndex>14</formatIndex>
+						<text>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Цветом выделено
+просто для удобства просмотра</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Кольором виділено
+просто для зручності перегляду</v8:content>
+							</v8:item>
+						</text>
+						<beginRow>1</beginRow>
+						<beginRowOffset>-21</beginRowOffset>
+						<endRow>2</endRow>
+						<endRowOffset>93</endRowOffset>
+						<beginColumn>1</beginColumn>
+						<beginColumnOffset>21</beginColumnOffset>
+						<endColumn>0</endColumn>
+						<endColumnOffset>522</endColumnOffset>
+						<autoSize>true</autoSize>
+						<pictureSize>Stretch</pictureSize>
+						<zOrder>0</zOrder>
+					</note>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>1</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>1</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Проверка соблюдения общих положений учетной политики организации</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Перевірка дотримання загальних положень облікової політики організації</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>18</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>19</f>
+					<tl/>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>3</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наличие учетной политики организации по бухгалтерскому и налоговому учету</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Наявність облікової політики організації по бухгалтерському і податковому обліку</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наличие записей в регистре «Учетная политика организаций» с датой, меньше или равной дате начала периода проверки</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Наявність записів у регістрі "Облікова політика організацій" з датою, менше або рівній даті початку періоду перевірки</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учетная политика организации для бухгалтерского и налогового учета на дату начала проверки установлена</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Облікова політика організації для бухгалтерського й податкового обліку на дату початку перевірки встановлена</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>4</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отсутствуют записи в регистре «Учетная политика организаций» по данной организации с датой, меньше или равной дате начала периода проверки</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відсутні записи в регістрі "Облікова політика організацій" по даній організації з датою, менше або рівній даті початку періоду перевірки</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>6</i>
+				<c>
+					<f>20</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ввод начальных сведений произведен не полностью – не заполнена учетная политика по бухгалтерскому и налоговому учету, или при начальном вводе данных записи регистров были сделаны текущей датой
+</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Введення початкових відомостей зроблене не повністю - не заповнена облікова політика по бухгалтерському й податковому обліку, або при початковому введенні дані записи регістрів були зроблені поточною датою
+</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Открыть список регистра сведений (Предприятие - Учетная политика - Учетная политика организаций) и внести запись по данной организации с датой, меньше или равной дате начала периода проверки</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відкрити список регістра відомостей (Підприємство - Облікова політика - Облікова політика організацій) і внести запис по даній організації з датою, менше або рівній даті початку періоду перевірки</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>4</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наличие учетной политики по персоналу</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Наявність облікової політики по персоналу</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наличие записи в регистре «Учетная политика по персоналу»</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Наявність запису в регістрі "Облікова політика по персоналу"</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>5</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учетная политика по персоналу установлена</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Облікова політика по персоналу встановлена</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>4</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отсутствует запись в регистре «Учетная политика по персоналу» по данной организации</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відсутній запис у регістрі "Облікова політика по персоналу" по даній організації</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>6</i>
+				<c>
+					<f>20</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ввод начальных сведений произведен не полностью – не заполнена учетная политика по персоналу</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Введення початкових відомостей зроблене не повністю - не заповнена облікова політика по персоналу</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>8</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Открыть список регистра сведений (Предприятие - Учетная политика - Учетная политика (по персоналу)) и внести запись по данной организации</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відкрити список регістра відомостей (Підприємство - Облікова політика - Облікова політика (по персоналі)) і внести запис по даній організації</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>5</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Неизменность учетной политики по бухгалтерскому учету в течение года</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Незмінність облікової політики по бухгалтерському обліку протягом  року</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отсутствие изменений значения реквизитов регистра «Учетная политика организаций», относящихся к бухгалтерскому учету, в периоде проверки с датой, отличающейся от начала года.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відсутність змін значення реквізитів регістра "Облікова політика організацій", що відноситься до бухгалтерського обліку, на період перевірки з датою, що відрізняється від початку року.</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>5</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Изменений в учетной политике организации, относящихся к бухгалтерскому учету, с датой, отличной от начала года, в периоде проверки не было</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Змін в обліковій політиці організації, що відносятся до бухгалтерського обліку, з датою, відмінною від початку року, у періоді перевірки не було</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>5</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>В периоде проверки выявлены изменения в учетной политике организации, относящиеся к бухгалтерскому учету, с датой, отличной от начала года</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>У періоді перевірки виявлені зміни в обліковій політиці організації, що відносяться до бухгалтерського обліку, з датою, відмінною від початку року</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>6</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>В учетную политику были внесены изменения в течение года</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>В облікову політику були внесені зміни протягом  року</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>8</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Открыть список регистра сведений (Предприятие - Учетная политика - Учетная политика организаций) и откорректировать записи по данной организации так, чтобы не было изменений в учетной политике в течение года, относящихся к бухгалтерскому учету</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відкрити список регістра відомостей (Підприємство - Облікова політика - Облікова політика організацій) і відкоригувати записи по даній організації так, щоб не було змін в обліковій політиці протягом  року, що ставляться до бухгалтерського обліку</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>6</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Неизменность учетной политики по налоговому учету в течение года</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Незмінність облікової політики по податковому обліку протягом  року</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отсутствие изменений значения реквизитов регистра «Учетная политика организаций», относящихся к налоговому учету, в периоде проверки с датой, отличающейся от начала года. Исключения – изменения, связанные с поддержкой законодательства</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відсутність змін значення реквізитів регістра "Облікова політика організацій", що ставляться до податкового обліку, у періоді перевірки з датою, що відрізняється від початку року. Виключення - зміни, пов'язані з підтримкою законодавства</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>5</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Изменений в учетной политике организации, относящихся к налоговому учету, с датой, отличной от начала года, не связанных с поддержкой изменений законодательства, в периоде проверки не было</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Змін в обліковій політиці організації, що відносятся до податкового обліку, з датою, відмінною від початку року, не пов'язаних з підтримкою змін законодавства, у періоді перевірки не було</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>5</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>В периоде проверки выявлены изменения в учетной политике организации, относящиеся к налоговому учету, с датой, отличной от начала года, которые могут быть не связаны с поддержкой изменений законодательства</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>У періоді перевірки виявлені зміни в обліковій політиці організації, що відносяться до податкового обліку, з датою, відмінної від початку року, які можуть бути не пов'язані з підтримкою змін законодавства</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>6</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>В учетную политику были внесены изменения в течение года</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>В облікову політику були внесені зміни протягом  року</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>8</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Открыть список регистра сведений (Предприятие - Учетная политика - Учетная политика организаций) и откорректировать записи по данной организации так, чтобы в учетной политике в течение года не было изменений, относящихся к налоговому учету, но не связанных с поддержкой изменений в законодательстве</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відкрити список регістра відомостей (Підприємство - Облікова політика - Облікова політика організацій) і відкоригувати записи по даній організації так, щоб в обліковій політиці протягом  року не було змін, що ставляться до податкового обліку, але не пов'язаних з підтримкою змін у законодавстві</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>7</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Соответствие способа оценки товаров в рознице использованию счетов учета товаров</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відповідність способу оцінки товарів у роздробі використанню рахунків обліку товарів</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Для способа оценки товаров в рознице «По стоимости приобретения» проверяется отсутствие остатков и оборотов по счетам 28.2, 28.5 (с субсчетами). Для способа оценки товаров в рознице "По продажной стоимости" проверяется отсутствие остатков и оборото в по счету 28.9.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Для способу оцінки товарів у роздробі "За вартістю придбання" перевіряється відсутність залишків і оборотів по рахунках 28.2, 28.5 (із субрахунками). Для способу оцінки товарів у роздробі "По продажній вартості" перевіряється відсутність залишків і оборото в по рахунку 28.9.</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Остатков и оборотов по счетам, используемых только при условии  учета товаров соответствующим образом, не обнаружено.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Залишків і оборотів по рахунках, використовуваних тільки за умови  обліку товарів відповідним чином, не виявлено.</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>5</f>
+				</c>
+			</c>
+			<c>
+				<i>6</i>
+				<c>
+					<f>20</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учетная политика была «задним числом» изменена, или были сделаны ручные проводки по счетам
+</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Облікова політика була "заднім числом" змінена, або були зроблені ручні проводки по рахунках
+</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>8</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Откорректировать и перепровести документы, в которых выбраны неверные счета и изменить ручные проводки</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відкоригувати й перепровести документи, у яких обрані невірні рахунки та змінити ручні проводки</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>8</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<formatIndex>16</formatIndex>
+			<c>
+				<c>
+					<f>16</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Операции по кассе</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Операції по касі</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>16</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>1</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>1</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Проверка правильности ведения кассовых операций</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Перевірка правильності ведення касових операцій</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>18</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>19</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>9</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отсутствие непроведенных кассовых документов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відсутність непроведених касових документів</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не должно оставаться непроведенных приходных и расходных кассовых ордеров, непомеченных на удаление</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Не повинне залишатися непроведених прибуткових і видаткових касових ордерів, непомічених на видалення</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Непроведенных кассовых документов, непомеченных на удаление, не обнаружено</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Непроведених касових документів, непомічених на видалення, не виявлено</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обнаружены непроведенные кассовые документы, непомеченные на удаление</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Виявлено непроведені касові документи, непомічені на видалення</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>6</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>- Документы могут быть записаны по ошибке
+- У документов могут быть заполнены не все обязательные реквизиты, поэтому они не проводятся
+- Документы могут быть сделаны непроведенными по ошибке
+</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>- Документи можуть бути записані помилково
+- У документів можуть бути заповнені не всі обов'язкові реквізити, тому вони не проводяться
+- Документи можуть бути зроблені непроведеними помилково
+</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Непроведенные документы следует или провести, или удалить.
+Список таких документов можно получить, например, с помощью формы групповой обработки (Сервис – Групповая обработка справочников  и документов)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Непроведені документи треба або провести, або видалити.
+Список таких документів можна одержати, наприклад, за допомогою форми групової обробки (Сервіс - Групова обробка довідників  і документів)</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>10</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отсутствие отрицательных остатков по кассе</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відсутність від’ємних залишків по касі</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Остаток денег в кассе на конец каждого дня должен быть больше или равен 0</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Залишок грошей у касі на кінець кожного дня повинен бути більше або рівним 0</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отрицательных остатков по кассе на конец дня в периоде проверки не обнаружено</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Негативних залишків по касі на кінець дня в періоді перевірки не виявлено</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обнаружены отрицательные остатки по кассе на конец дня</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Виявлено від'ємні залишки по касі на кінець дня</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>6</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>- Не все кассовые документы введены в учетную базу. 
+- Некоторые документы введены с неправильной датой
+</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>- Не всі касові документи введені в облікову базу. 
+- Деякі документи введені з неправильною датою
+</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>- Проверить и при необходимости изменить даты проведенных кассовых документов
+- Внести недостающие приходные документы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>- Перевірити та при необхідності змінити дати проведених касових документів
+- Внести відсутні прибуткові документи</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>11</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Соблюдение лимита остатков денег в кассе</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Дотримання ліміту залишків грошей у касі</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Остаток денег в кассе на конец каждого дня не должен превышать установленного банком лимита </v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Залишок грошей у касі на кінець кожного дня не повинен перевищувати встановленого банком ліміту</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Превышений лимита остатка наличных в кассе не обнаружено</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Перевищень ліміту залишку готівки в касі не виявлено</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>5</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обнаружено превышение установленного лимита остатка наличных в кассе</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Виявлено перевищення встановленого ліміту залишку готівки в касі</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>6</i>
+				<c>
+					<f>20</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>- Не все расходные документы проведены.
+- Некоторые документы проведены неправильными датами
+- Остаток фактически превысил установленный лимит.
+</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>- Не всі видаткові документи проведені.
+- Деякі документи проведені неправильними датами
+- Залишок фактично перевищив установлений ліміт.
+</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>8</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>- Проверить и при необходимости изменить даты проведенных кассовых документов
+- Внести недостающие расходные документы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>- Перевірити та при необхідності змінити дати проведених касових документів
+- Внести відсутні видаткові документи</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>12</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Соблюдение нумерации ПКО и РКО</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Дотримання нумерації ПКО й ВКО</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Нумерация ПКО и РКО должна вестись в хронологическом порядке, нарушение возрастающего порядка номеров документов возможно только в пределах дня</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Нумерація ПКО й ВКО повинна вестися в хронологічному порядку, порушення зростаючого порядку номерів документів можливо тільки в межах дня</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Нарушений в нумерации приходных и расходных кассовых документов не выявлено</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Порушень у нумерації прибуткових і видаткових касових документів не виявлено</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обнаружены случаи нарушения хронологической нумерации кассовых документов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Виявлено випадки порушення хронологічної нумерації касових документів</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>6</i>
+				<c>
+					<f>20</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Часть документов была внесена в программу «задним числом».</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Частина документів була внесена в програму "заднім числом".</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>- Проверить правильность дат в кассовых документах
+- Восстановить хронологическую нумерацию документов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>- Перевірити правильність дат в касових документах
+- Відновити хронологічну нумерацію документів</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>13</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выдача денег под отчет только после отчета по ранее выданным суммам</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Видача грошей під звіт тільки після звіту по раніше виданих сумах</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выдача наличных денег под отчет должна производиться при условии полного отчета по ранее выданным авансам.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Видача готівки  під звіт повинна вироблятися за умови повного звіту за раніше виданими авансами.</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Случаев выдачи денежных средств под отчет без полного отчета по ранее полученным авансам не обнаружено</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Випадків видачі коштів  під звіт без повного звіту по раніше отриманих авансах не виявлено</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>5</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выявлены случаи выдачи денежных средств под отчет без полного отчета подотчетного лица по ранее полученным авансам</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Виявлено випадки видачі коштів  під звіт без повного звіту підзвітної особи по раніше отриманих авансах</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>6</i>
+				<c>
+					<f>21</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>- Авансовые отчеты, РКО или ПКО проведены с неверными датами
+- Не проведена часть авансовых отчетов
+- Не проведены операции возврата подотчетных сумм
+</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>- Авансові звіти, ВКО або ПКО проведені з невірними датами
+- Не проведена частина авансових звітів
+- Не проведені операції повернення підзвітних сум
+</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>8</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>- Проверить и при необходимости изменить даты кассовых документов, по которым производилась выдача под отчет и возврат подотчетных сумм
+- Проверить и при необходимости изменить даты авансовых отчетов
+- Внести недостающие приходные документы по возврату подотчетных сумм и авансовые отчеты</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>- Перевірити та при необхідності змінити дати касових документів, по яких виконувалася видача під звіт і повернення підзвітних сум
+- Перевірити та при необхідності змінити дати авансових звітів
+- Внести відсутні прибуткові документи по поверненню підзвітних сум і авансові звіти</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>14</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отсутствие передач подотчетных сумм от одного лица другому</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відсутність передач підзвітних сум від однієї особи іншому</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не должна производиться передача выданных под отчет денег одним лицом другому</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Не повинна відбуватися передача виданих під звіт грошей однією особою іншому</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Передачи выданных под отчет средств от одного подотчетного лица другому не производилось</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Передачі виданих під звіт коштів від однієї підзвітної особи іншій не відбувалося</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>5</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обнаружены случаи передачи выданных под отчет средств от одного подотчетного лица другому</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Виявлено випадки передачі виданих під звіт коштів від однієї підзвітної особи іншій</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>6</i>
+				<c>
+					<f>21</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>- Проведены авансовые отчеты, в которых сотрудник передает подотчетные деньги другому сотруднику или сделаны ручные проводки с некорректной корреспонденцией Дт 372 Кт 372</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>- Проведені авансові звіти, у яких співробітник передає підзвітні гроші іншому співробітникові або зроблені ручні проводки з некоректною кореспонденцією Дт 372 Кт 372</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Исправить некорректные авансовые отчеты, удалить проводки. Оформить вместо них возврат подотчетных сумм в кассу и выдачу под отчет другому подотчетному лицу
+</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Виправити некоректні авансові звіти, видалити проводки. Оформити замість них повернення підзвітних сум у касу та видачу під звіт іншій підзвітній особі
+</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>15</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выдача денег под отчет только работникам организации</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Видача грошей під звіт тільки працівникам організації</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Денежные средства под отчет не должны выдаваться лицам, не являющимся работниками организации</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Кошти  під звіт не повинні видаватися особам, що не є працівниками організації</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Случаев выдачи денежных средств под отчет лицам, не являющимся работниками организации, не выявлено</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Випадків видачі коштів  під звіт особам, що не є працівниками організації, не виявлено</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>4</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выявлены случаи выдачи денежных средств под отчет лицам, не являющимся, по учетным данным, работниками организации</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Виявлено випадки видачі коштів  під звіт особам, що не є, за обліковим даними, працівниками організації</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>6</i>
+				<c>
+					<f>21</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>- Отсутствует проведенный документ "Прием на работу в организацию" по работникам, получающим деньги под отчет
+- Производилась выдача денег под отчет работающим по договорам,  учредителям, не являющимся работниками, или другим физическим лицам</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>- Відсутній проведений документ "Прийом на роботу в організацію" по працівникамх, що одержують гроші під звіт
+- Відбувалась видача грошей під звіт працюючим по договорах,  засновникам, що не є працівниками, або іншим фізичним особам</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>21</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>- Проверить наличие проведенных документов "Прием на работу в организацию" по всем работникам, получающим деньги под отчет
+- Выдачу денег работающим по договорам, учредителям, не являющимся работниками, и другим физическим лицам оформить с использованием других счетов бухгалтерского учета.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>- Перевірити наявність проведених документів "Прийом на роботу в організацію" по всіх працівниках, що одержують гроші під звіт
+- Видачу грошей працюючоим по договорах, засновникам, що не є працівниками, і іншим фізичним особам оформити з використанням інших рахунків бухгалтерського обліку.</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>16</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<formatIndex>16</formatIndex>
+			<c>
+				<c>
+					<f>17</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учет налога на добавленную стоимость</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Облік податку на додану вартість</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>1</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>1</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Проверка правильности отражения операций, связанных с учетом НДС</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Перевірка правильності відображення операцій, пов'язаних з обліком ПДВ</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>18</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>19</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>17</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Контроль даты актуальности учета</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Контроль дати актуальності обліку</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Для правильной работы подсистемы НДС дата актуальности учета по разделам: НДС, расчеты с контрагентами,  оценка МПЗ при выбытии, должна быть либо не установлена, либо находиться не раньше даты конца периода проверки</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Для правильної роботи підсистеми ПДВ дата актуальності обліку по розділах: ПДВ, розрахунки з контрагентами,  оцінка МВЗ при вибутті, повинна бути або не встановлена, або перебувати не раніше дати кінця періоду перевірки</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ошибок, связанных с неверной установкой даты актуальности учета, не обнаружено</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Помилок, пов'язаних з невірною установкою дати актуальності обліку, не виявлено</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата актуальности учета меньше конца периода проверки.
+Документы с датой более поздней, чем дата актуальности учета, при проведении не делают движений по регистрам подсистемы НДС, не производят зачета авансов, корректного списания партий ТМЦ, что приводит к неверным данным подсистемы НДС</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Дата актуальності обліку менше кінця періоду перевірки.
+Документи з датою пізнішою, за дату актуальності обліку, при проведенні не роблять рухів по регістрах підсистеми ПДВ, не роблять заліку авансів, коректного списання партій ТМЦ, що приводить до невірних даних підсистеми ПДВ</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>6</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата актуальности итогов была сдвинута назад для повышения скорости проведения документов непосредственно при их вводе, а обратный сдвиг даты актуальности вперед не был произведен</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Дата актуальності підсумків була зрушена назад для підвищення швидкості проведення документів безпосередньо при їхньому введенні, а зворотне зрушення дати актуальності вперед не був зроблений</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Открыть форму списка регистра сведений «Дата актуальности учета» (Сервис - Управление датой актуальности учета). Установить дату актуальности учета по разделам: НДС, расчеты с контрагентами,  оценка МПЗ при выбытии, не раньше даты конца периода проверки. Согласиться с предложением перепровести документы.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відкрити форму списку регістра відомостей "Дата актуальності обліку" (Сервіс - Управління датою актуальності обліку). Установити дату актуальності обліку по розділах: ПДВ, розрахунки з контрагентами,  оцінка МПЗ при вибутті, не раніше дати кінця періоду перевірки. Погодитися із пропозицією перепровести документи.</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>18</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>1</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Полнота отражения сумм НДС по авансам от покупателей (для договоров со "сложным" налоговым учетом)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Повнота відображення сум ПДВ по авансах від покупців (по договорах зі "складним" податковим обліком)</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Все суммы авансов, полученных от покупателей, должны быть отражены по бухгалтерскому и налоговому учету.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Всі суми авансів, отриманих від покупців, повинні бути відображені по бухгалтерському і податковому обліку.</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>4</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Все суммы НДС, по полученым аванса, отражены в бухгалтерском и налоговом учете.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Всі суми ПДВ, по отриманим авансам, відображені в бухгалтерському і податковому обліку.</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>4</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обнаружены суммы НДС по полученным авансам, незарегистрированные в бухгалтерскоми налоговом учете</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Виявлено суми ПДВ по отриманим авансах, незареєстрованні в бухгалтерскоми податковому обліку</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не сформирован документ "Регистрация авансов в налоговом учете" или после формирования этого документа, документы отражающие авансы, были введены "задним числом".</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Не сформований документ "Реєстрація авансів у податковому обліку" або після формування цього документа, документи  аванси, що відбивають, були уведені "заднім числом".</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сформировать документ "Регистрация авансов в налоговом учете".</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Сформувати документ "Реєстрація авансів у податковому обліку".</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>19</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<formatIndex>16</formatIndex>
+			<c>
+				<c>
+					<f>17</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учет производственных операций</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Облік виробничих операцій</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>1</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>1</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Проверка правильности отражения операций, связанных с производством продукции</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Перевірка правильності відображення операцій, пов'язаних із виробництвом продукції</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>18</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>19</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>20</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наличие параметров закрытия счетов по подразделениям</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Наявність параметрів закриття рахунків по підрозділах</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>При использовании способа расчета себестоимости продукции "по подразделениям", обязательно наличие документа "Установка порядка подразделений для закрытия счетов".</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>При використанні способу розрахунку собівартості продукції "по підрозділах", обов'язкова наявність документа "Встановлення порядку підрозділів для закриття рахунків".</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Есть проведенный документ «Установка порядка подразделений для закрытия счетов».</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Є проведений документ "Встановлення порядку підрозділів для закриття рахунків".</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Есть организации для которых отсутствует документ «Установка порядка подразделений для закрытия счетов». Для этих организаций не будет произведен расчет себестоимости по подразделениям.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Є організації для яких відсутній документ "Встановлення порядку підрозділів для закриття рахунків". Для цих організацій не буде зроблений розрахунок собівартості по підрозділах.</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>6</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не введены или не проведены документы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Не введені або не проведені документи</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Открыть список документов (Предприятие – Учетная политика - Установка порядка подразделений для закрытия счетов), заполнить и провести документы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відкрити список документів (Підприємство - Облікова політика - Встановка порядку підрозділів для закриття рахунків), заповнити та провести документи</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>21</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<formatIndex>16</formatIndex>
+			<c>
+				<c>
+					<f>17</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Определение финансовых результатов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Визначення фінансових результатів</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>1</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>1</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Проверка полноты отражения операций, необходимых для определения финансового результата</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Перевірка повноти відображення операцій, необхідних для визначення фінансового результату</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>17</f>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>18</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>19</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>22</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Определение отсроченных налоговых активов и обязательств и отражения суммы расходов по налогу на прибыль.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Визначення відстрочених податкових активів і зобов'язань і відображення суми витрат по податку на прибуток.</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>В конце налогового периода (квартала), после окончания редактирования всех налоговых данных, должен быть создан документ «Расчеты по налогу на прибыль». </v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Наприкінці  податкового періоду (кварталу), після закінчення редагування всіх податкових даних, повинен бути створений документ "Розрахунки по податку на прибуток".</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>5</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Есть проведенный документ «Расчеты по налогу на прибыль».</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Є проведений документ "Розрахунки по податку на прибуток".</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>5</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ «Расчеты по налогу на прибыль» отсутствует или не проведен.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Документ "Розрахунки по податку на прибуток" відсутній або не проведений.</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не введены или не проведены документы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Не введені або не проведені документи</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Открыть список документов.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відкрити список документів.</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>23</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Определение финансовых результатов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Визначення фінансових результатів</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>2</i>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Завершающим документом месяца должен быть документ "Определение финансовых результатов" с установленным флагом "Закрывать доходы и расходы (на счет 79)". А в конце года - с установленным флагом "Рассчитывать прибыль/убыток (на счете 44)"</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Завершальним документом місяця повинен бути документ "Визначення фінансових результатів" із встановленим прапорцем "Закривати доходи і витрати (на рахунок 79)". А наприкінці  року - із установленим прапором "Розраховувати прибуток/збиток (на рахунку 44)"</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Есть проведенный документ «Определение финансовых результатов».</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Є проведений документ "Визначення фінансових результатів".</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ «Определение финансовых результатов» отсутствует или не последний в проверяемом периоде.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Документ "Визначення фінансових результатів" відсутній або не останній у перевіряємому періоді.</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>6</i>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Не введены или не проведены документы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Не введені або не проведені документи</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>0</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Открыть список документов (Операции –  Регламентые операции - Определение финансовых результатов), заполнить и провести документы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Відкрити список документів (Операції - Регламентні операції - Визначення фінансових результатів), заповнити та провести документи</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>24</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<empty>true</empty>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>25</index>
+		<row>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+			<c>
+				<c>
+					<f>1</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>дополнительные строки для проверок добавлять перед этой строкой</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>додаткові рядки для перевірок додавати перед цим рядком</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>13</f>
+				</c>
+			</c>
+			<c>
+				<i>9</i>
+				<c>
+					<f>12</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<templateMode>true</templateMode>
+	<defaultFormatIndex>12</defaultFormatIndex>
+	<height>26</height>
+	<vgRows>26</vgRows>
+	<namedItem xsi:type="NamedItemCells">
+		<name>ВыдачаПодотчетПослеОтчета</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>13</beginRow>
+			<endRow>13</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>ДатаАктуальностиНДСПродажи</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>17</beginRow>
+			<endRow>17</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>ДвижениеВнутри372Счета</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>14</beginRow>
+			<endRow>14</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>КомментарийРезультатаНеВыполнена</name>
+		<area>
+			<type>Rectangle</type>
+			<beginRow>1</beginRow>
+			<endRow>25</endRow>
+			<beginColumn>5</beginColumn>
+			<endColumn>5</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>КомментарийРезультатаНетОшибок</name>
+		<area>
+			<type>Rectangle</type>
+			<beginRow>1</beginRow>
+			<endRow>25</endRow>
+			<beginColumn>3</beginColumn>
+			<endColumn>3</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>КомментарийРезультатаОшибка</name>
+		<area>
+			<type>Rectangle</type>
+			<beginRow>1</beginRow>
+			<endRow>25</endRow>
+			<beginColumn>4</beginColumn>
+			<endColumn>4</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>ЛимитКассы</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>11</beginRow>
+			<endRow>11</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>МинусыПоКассе</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>10</beginRow>
+			<endRow>10</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>Наименование</name>
+		<area>
+			<type>Rectangle</type>
+			<beginRow>1</beginRow>
+			<endRow>25</endRow>
+			<beginColumn>0</beginColumn>
+			<endColumn>0</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>НаличиеПараметровЗакрытияСчетовПоПодразделениям</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>20</beginRow>
+			<endRow>20</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>НаличиеУчП</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>3</beginRow>
+			<endRow>3</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>НаличиеУчП_Перс</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>4</beginRow>
+			<endRow>4</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>НДСсАвансовВБУиНУ</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>18</beginRow>
+			<endRow>18</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>НеизменностьУчП_БУ</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>5</beginRow>
+			<endRow>5</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>НеизменностьУчП_НУ</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>6</beginRow>
+			<endRow>6</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>НепроведенныеПКО_РКО</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>9</beginRow>
+			<endRow>9</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>НумерацияПКО_РКО</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>12</beginRow>
+			<endRow>12</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>ОпределениеФинансовыхРезультатов</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>23</beginRow>
+			<endRow>23</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>Отключено</name>
+		<area>
+			<type>Rectangle</type>
+			<beginRow>1</beginRow>
+			<endRow>25</endRow>
+			<beginColumn>10</beginColumn>
+			<endColumn>10</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>ОценкаРозницы</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>7</beginRow>
+			<endRow>7</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>ПодотчетТолькоРаботникам</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>15</beginRow>
+			<endRow>15</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>Правила</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>2</beginRow>
+			<endRow>25</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>ПредметКонтроля</name>
+		<area>
+			<type>Rectangle</type>
+			<beginRow>1</beginRow>
+			<endRow>25</endRow>
+			<beginColumn>2</beginColumn>
+			<endColumn>2</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>ПричиныОшибок</name>
+		<area>
+			<type>Rectangle</type>
+			<beginRow>1</beginRow>
+			<endRow>25</endRow>
+			<beginColumn>6</beginColumn>
+			<endColumn>6</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>РазделКасса</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>8</beginRow>
+			<endRow>8</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>РазделНДС</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>16</beginRow>
+			<endRow>16</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>РазделОпределениеФинансовыхРезультатов</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>21</beginRow>
+			<endRow>21</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>РазделПроизводство</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>19</beginRow>
+			<endRow>19</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>РазделУчПолитики</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>2</beginRow>
+			<endRow>2</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>РасчетПоНалогуНаПрибыль</name>
+		<area>
+			<type>Rows</type>
+			<beginRow>22</beginRow>
+			<endRow>22</endRow>
+			<beginColumn>-1</beginColumn>
+			<endColumn>-1</endColumn>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>РежимОтладки</name>
+		<area>
+			<type>Rectangle</type>
+			<beginRow>1</beginRow>
+			<endRow>25</endRow>
+			<beginColumn>9</beginColumn>
+			<endColumn>9</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>Рекомендации</name>
+		<area>
+			<type>Rectangle</type>
+			<beginRow>1</beginRow>
+			<endRow>25</endRow>
+			<beginColumn>7</beginColumn>
+			<endColumn>7</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>ТекстАлгоритма</name>
+		<area>
+			<type>Rectangle</type>
+			<beginRow>1</beginRow>
+			<endRow>25</endRow>
+			<beginColumn>8</beginColumn>
+			<endColumn>8</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>ЭтоГруппа</name>
+		<area>
+			<type>Rectangle</type>
+			<beginRow>1</beginRow>
+			<endRow>25</endRow>
+			<beginColumn>1</beginColumn>
+			<endColumn>1</endColumn>
+			<columnsID>8934520c-492d-4814-a748-f532a6399b92</columnsID>
+		</area>
+	</namedItem>
+	<font faceName="Arial" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute"/>
+	<format>
+		<width>216</width>
+		<verticalAlignment>Top</verticalAlignment>
+		<textPlacement>Wrap</textPlacement>
+	</format>
+	<format>
+		<width>42</width>
+		<verticalAlignment>Top</verticalAlignment>
+		<textPlacement>Wrap</textPlacement>
+	</format>
+	<format>
+		<width>48</width>
+		<verticalAlignment>Top</verticalAlignment>
+		<textPlacement>Wrap</textPlacement>
+	</format>
+	<format>
+		<width>454</width>
+		<verticalAlignment>Top</verticalAlignment>
+		<textPlacement>Wrap</textPlacement>
+	</format>
+	<format>
+		<width>435</width>
+		<verticalAlignment>Top</verticalAlignment>
+		<textPlacement>Wrap</textPlacement>
+	</format>
+	<format>
+		<width>434</width>
+		<verticalAlignment>Top</verticalAlignment>
+		<textPlacement>Wrap</textPlacement>
+	</format>
+	<format>
+		<width>441</width>
+		<verticalAlignment>Top</verticalAlignment>
+		<textPlacement>Wrap</textPlacement>
+	</format>
+	<format>
+		<width>423</width>
+		<verticalAlignment>Top</verticalAlignment>
+		<textPlacement>Wrap</textPlacement>
+	</format>
+	<format>
+		<width>358</width>
+	</format>
+	<format>
+		<width>54</width>
+	</format>
+	<format>
+		<font>0</font>
+	</format>
+	<format>
+		<width>72</width>
+	</format>
+	<format>
+		<verticalAlignment>Top</verticalAlignment>
+		<textPlacement>Wrap</textPlacement>
+	</format>
+	<format>
+		<verticalAlignment>Top</verticalAlignment>
+		<textColor>style:ToolTipTextColor</textColor>
+		<backColor>style:ToolTipBackColor</backColor>
+	</format>
+	<format>
+		<width>72</width>
+		<verticalAlignment>Top</verticalAlignment>
+		<textPlacement>Wrap</textPlacement>
+	</format>
+	<format>
+		<backColor>#B4B4B4</backColor>
+	</format>
+	<format>
+		<verticalAlignment>Top</verticalAlignment>
+		<backColor>#B4B4B4</backColor>
+		<textPlacement>Wrap</textPlacement>
+	</format>
+	<format>
+		<width>72</width>
+		<backColor>#B4B4B4</backColor>
+	</format>
+	<format>
+		<width>42</width>
+		<verticalAlignment>Top</verticalAlignment>
+		<backColor>#B4B4B4</backColor>
+		<textPlacement>Wrap</textPlacement>
+	</format>
+	<format>
+		<width>245</width>
+		<verticalAlignment>Top</verticalAlignment>
+		<textPlacement>Wrap</textPlacement>
+	</format>
+	<format>
+		<width>275</width>
+		<verticalAlignment>Top</verticalAlignment>
+		<textPlacement>Wrap</textPlacement>
+	</format>
+</document>

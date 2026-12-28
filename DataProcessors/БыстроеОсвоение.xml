@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.12">
+	<DataProcessor uuid="c2ab3456-4017-49c4-a344-0ddfe1845cc7">
+		<InternalInfo>
+			<xr:GeneratedType name="DataProcessorObject.БыстроеОсвоение" category="Object">
+				<xr:TypeId>efea5a45-32d7-49b2-b706-df87689473a2</xr:TypeId>
+				<xr:ValueId>b0bc9516-9660-42c6-9c3d-ab47ad298495</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DataProcessorManager.БыстроеОсвоение" category="Manager">
+				<xr:TypeId>a026b4b7-2432-479a-a008-0411fdbac659</xr:TypeId>
+				<xr:ValueId>4538d886-12ac-4510-a720-9c87b39483e5</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>БыстроеОсвоение</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Быстрое освоение 1С:Бухгалтерии 8 для Украины</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Швидке освоєння 1С:Бухгалтерії 8 для України</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>false</UseStandardCommands>
+			<DefaultForm>DataProcessor.БыстроеОсвоение.Form.Форма</DefaultForm>
+			<AuxiliaryForm/>
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<ExtendedPresentation/>
+			<Explanation/>
+		</Properties>
+		<ChildObjects>
+			<Form>Форма</Form>
+			<Form>ФормаПолезнойИнформации</Form>
+			<Template>ДоброПожаловать</Template>
+			<Template>ЗаполнениеСведенийОбОрганизации</Template>
+			<Template>ЗаполнениеПараметровУчетнойПолитики</Template>
+			<Template>ПланCчетовБухгалтерскогоИНалоговогоУчета</Template>
+			<Template>НастройкаАналитическогоУчетаЗапасов</Template>
+			<Template>ЗаполнениеСведенийОДеловыхПартнерахОрганизации</Template>
+			<Template>ЗаполнениеСведенийОТоварахИУслугахПриобретаемыхИРеализуемыхОрганизацией</Template>
+			<Template>ОтражениеХозяйственныхОперацийСПомощьюДокументов</Template>
+			<Template>СправочникКорреспонденцийСчетов</Template>
+			<Template>НеавтоматизированныйВводПроводокБухгалтерскогоИНалоговогоУчета</Template>
+			<Template>ЖурналОперацийИЖурналПроводок</Template>
+			<Template>ПокупкаТоваров</Template>
+			<Template>ВыставлениеСчетаНаОплатуПокупателю</Template>
+			<Template>ПоступлениеДенежныхСредствОтПокупателяНаРасчетныйСчетОрганизации</Template>
+			<Template>ПродажаТоваров</Template>
+			<Template>ПеречислениеДенежныхСредствПоставщикуСРасчетногоСчетаОрганизацииПлатежноеПоручение</Template>
+			<Template>ЗавершениеПериодаМесяца</Template>
+			<Template>ПолучениеДанныхПоОстаткамИОборотамСчетовБухгалтерскогоИНалоговогоУчета</Template>
+			<Template>ФормированиеОтчетностиБухгалтерскийБаланс</Template>
+		</ChildObjects>
+	</DataProcessor>
+</MetaDataObject>

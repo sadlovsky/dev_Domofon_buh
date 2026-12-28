@@ -1,0 +1,125 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.12">
+	<FilterCriterion uuid="338885fd-1bb6-4abf-a0ed-f5eac10a0dd8">
+		<InternalInfo>
+			<xr:GeneratedType name="FilterCriterionManager.СтруктураПодчиненности" category="Manager">
+				<xr:TypeId>84fca87b-2e77-4e36-9b85-780cf4d6ee5d</xr:TypeId>
+				<xr:ValueId>709b5563-a06a-44eb-9db8-7b1d86463a53</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="FilterCriterionList.СтруктураПодчиненности" category="List">
+				<xr:TypeId>6a866b89-6698-4da5-b68a-5d94c2842f2e</xr:TypeId>
+				<xr:ValueId>8518944a-5e88-4955-8fc4-7c038c72a98d</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>СтруктураПодчиненности</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Структура подчиненности</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Структура підпорядкованості</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<Type>
+				<v8:TypeSet>cfg:DocumentRef</v8:TypeSet>
+			</Type>
+			<UseStandardCommands>false</UseStandardCommands>
+			<Content>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.АвансовыйОтчет.TabularSection.ВозвратнаяТара.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.АвансовыйОтчет.TabularSection.ВыданныеАвансы.Attribute.ДокументАванса</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.АвансовыйОтчет.TabularSection.ОплатаПоставщикам.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.АвансовыйОтчет.TabularSection.Прочее.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.АвансовыйОтчет.TabularSection.Товары.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.АктОбОказанииПроизводственныхУслуг.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.АктСверкиВзаиморасчетов.TabularSection.ПоДаннымОрганизации.Attribute.Документ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.АктСверкиВзаиморасчетов.TabularSection.ПоДаннымКонтрагента.Attribute.Документ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ВозвратТоваровОтПокупателя.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ВозвратТоваровОтПокупателя.Attribute.ДокументОтгрузки</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ВозвратТоваровПоставщику.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ВозвратТоваровПоставщику.Attribute.ДокументПоступления</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ГТДИмпорт.TabularSection.Товары.Attribute.ДокументПартии</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ГТДИмпорт.TabularSection.Оборудование.Attribute.ДокументПартии</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.Доверенность.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ДокументРасчетовСКонтрагентом.Attribute.ДокументОснование</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ИзменениеНалоговогоНазначенияЗапасов.TabularSection.Товары.Attribute.ДокументОприходования</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.КорректировкаДолга.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.КорректировкаДолга.TabularSection.СуммыДолга.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.КорректировкаЗаписейРегистров.TabularSection.ЗаполнениеДвижений.Attribute.Документ</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.КорректировкаОжидаемогоИПодтвержденногоНДС.TabularSection.ПриобретенияПодтвержденный.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.КорректировкаОжидаемогоИПодтвержденногоНДС.TabularSection.ПриобретенияОжидаемый.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.КорректировкаОжидаемогоИПодтвержденногоНДС.TabularSection.ПродажиПодтвержденный.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.КорректировкаОжидаемогоИПодтвержденногоНДС.TabularSection.ПродажиОжидаемый.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.НалоговаяНакладная.Attribute.ДокументОснование</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.НалоговаяНакладная.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.НалоговаяНакладная.Attribute.ДокументВводаНаОсновании</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.НачислениеЗарплатыРаботникамОрганизаций.Attribute.ПерерассчитываемыйДокумент</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ОприходованиеТоваров.Attribute.ИнвентаризацияТоваровНаСкладе</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ОтчетКомиссионераОПродажах.Attribute.СделкаПоПриобретению</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ОтчетКомиссионераОПродажах.Attribute.СделкаПоРеализации</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ОтчетОРозничныхПродажах.Attribute.ИнвентаризацияТоваровНаСкладе</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ОтчетОРозничныхПродажах.TabularSection.Товары.Attribute.ДокументПродажи</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ОтчетОРозничныхПродажах.TabularSection.Товары.Attribute.ДокументОприходования</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ОтчетПроизводстваЗаСмену.TabularSection.Материалы.Attribute.ДокументОприходования</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПередачаНМА.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПередачаОС.Attribute.ДокПодготовкаКПередачеОС</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПередачаОС.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПередачаТоваров.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПеремещениеМалоценныхАктивовВЭксплуатации.TabularSection.МалоценныеАктивы.Attribute.ПартияМалоценныхАктивовВЭксплуатации</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПеремещениеТоваров.TabularSection.Товары.Attribute.ДокументОприходования</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПереоценкаТоваровВРознице.Attribute.ДокументУстановкиЦен</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПлатежноеПоручениеВходящее.Attribute.ДокументОснование</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПлатежноеПоручениеВходящее.TabularSection.РасшифровкаПлатежа.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПлатежноеПоручениеВходящее.TabularSection.РасшифровкаПлатежа.Attribute.ДокументПередачиОС</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПлатежноеПоручениеИсходящее.Attribute.ДокументОснование</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПлатежноеПоручениеИсходящее.TabularSection.ВыплатаЗаработнойПлаты.Attribute.Ведомость</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПлатежноеПоручениеИсходящее.TabularSection.РасшифровкаПлатежа.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПлатежноеПоручениеИсходящее.TabularSection.ПеречислениеНалогов.Attribute.Ведомость</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПлатежныйОрдерПоступлениеДенежныхСредств.Attribute.ДокументОснование</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПлатежныйОрдерПоступлениеДенежныхСредств.TabularSection.РасшифровкаПлатежа.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПлатежныйОрдерПоступлениеДенежныхСредств.TabularSection.РасшифровкаПлатежа.Attribute.ДокументПередачиОС</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПлатежныйОрдерСписаниеДенежныхСредств.Attribute.ДокументОснование</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПлатежныйОрдерСписаниеДенежныхСредств.TabularSection.РасшифровкаПлатежа.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПлатежныйОрдерСписаниеДенежныхСредств.TabularSection.ВыплатаЗаработнойПлаты.Attribute.Ведомость</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПокупкаПродажаВалюты.Attribute.Заявка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПоступлениеДопРасходов.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПоступлениеДопРасходов.TabularSection.Товары.Attribute.ДокументПартии</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПоступлениеДопРасходов.TabularSection.Оборудование.Attribute.ДокументПартии</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПоступлениеИзПереработки.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПоступлениеНМА.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПоступлениеТоваровУслуг.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.Приложение1КНалоговойНакладной.Attribute.НалоговаяНакладная</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.Приложение2КНалоговойНакладной.Attribute.НалоговаяНакладная</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.Приложение2КНалоговойНакладной.Attribute.ДокументОснование</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.Приложение2КНалоговойНакладной.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПриходныйКассовыйОрдер.Attribute.ДокументОснование</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПриходныйКассовыйОрдер.TabularSection.РасшифровкаПлатежа.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПриходныйКассовыйОрдер.TabularSection.РасшифровкаПлатежа.Attribute.ДокументПередачиОС</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РасходныйКассовыйОрдер.Attribute.ДокументОснование</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РасходныйКассовыйОрдер.Attribute.ПлатежнаяВедомость</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РасходныйКассовыйОрдер.TabularSection.ВыплатаЗаработнойПлаты.Attribute.Ведомость</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РасходныйКассовыйОрдер.TabularSection.РасшифровкаПлатежа.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РеализацияТоваровУслуг.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РеализацияТоваровУслуг.TabularSection.Товары.Attribute.ДокументОприходования</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РеализацияУслугПоПереработке.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РегистрацияВходящегоНалоговогоДокумента.Attribute.ДокументОснование</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РегистрацияВходящегоНалоговогоДокумента.Attribute.Сделка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.СписаниеМалоценныхАктивовИзЭксплуатации.TabularSection.МалоценныеАктивы.Attribute.ПартияМалоценныхАктивовВЭксплуатации</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.СписаниеТоваров.Attribute.ИнвентаризацияТоваровНаСкладе</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.СписаниеТоваров.TabularSection.Товары.Attribute.ДокументОприходования</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ТребованиеНакладная.Attribute.ДокументОснование</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ТребованиеНакладная.TabularSection.Материалы.Attribute.ДокументОприходования</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ЭлектронноеПисьмо.Attribute.Основание</xr:Item>
+			</Content>
+			<DefaultForm/>
+			<AuxiliaryForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+		</Properties>
+		<ChildObjects/>
+	</FilterCriterion>
+</MetaDataObject>
