@@ -978,6 +978,13 @@
 		</right>
 	</object>
 	<object>
+		<name>DataProcessor.БухгалтерскиеИтоги</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.УдалитьВводНачальныхОстатковПоЗарплате</name>
 		<right>
 			<name>Read</name>

@@ -53,6 +53,12 @@ def allowed(name, operation, org, fields, permissions):
 
 
 class WarehouseAccess(unittest.TestCase):
+    def test_ordinary_application_startup(self):
+        # ПриНачалеРаботыСистемы створює БИ навіть без доступу до бухгалтерських звітів.
+        self.assertEqual(set(rights("DataProcessor.БухгалтерскиеИтоги")), {"Use"})
+        for name in ("ПанельФункций", "ДополнительнаяИнформация", "БыстроеОсвоение", "Почта"):
+            self.assertTrue({"Use", "View"}.issubset(rights("DataProcessor." + name)), name)
+
     def test_catalog_and_session(self):
         self.assertEqual(restriction("Catalog.Склады", "Read").split("ГДЕ ")[1],
                          "ТекущаяТаблица.Ссылка В (&ВидимыеСклады)")
