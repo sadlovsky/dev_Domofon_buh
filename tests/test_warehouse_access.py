@@ -2,6 +2,7 @@
 
 import itertools
 import re
+import sqlite3
 import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -13,6 +14,8 @@ TEMPLATES = {t.findtext("{*}name"): t.findtext("{*}condition")
              for t in ROLE.findall("{*}restrictionTemplate")}
 READ, RECEIPT, ISSUE = "ДоступныеСклады", "СкладыДляПоступления", "СкладыДляРасхода"
 MODIFY = ("Insert", "Update", "Delete")
+ACCOUNT_REPORT = Path("Reports/ОборотноСальдоваяВедомостьПоСчету")
+ACCOUNT_SCHEMA = ET.parse(ACCOUNT_REPORT / "Templates/ОсновнаяСхемаКомпоновкиДанных/Ext/Template.xml")
 
 
 def rights(name):
@@ -119,7 +122,10 @@ class WarehouseAccess(unittest.TestCase):
 
     def test_report_entry_points(self):
         self.assertEqual(set(rights("Report.ЗалишкиНаСкладі")), {"Use", "View"})
-        for name in ("Report.ОборотноСальдоваяВедомостьПоСчету", "Report.АнализСубконто",
+        self.assertEqual(set(rights("Report." + ACCOUNT_REPORT.name)), {"Use", "View"})
+        for name in ("Report.ОборотноСальдоваяВедомость", "Report.АнализСубконто",
+                     "Report.ОборотноСальдоваяВедомостьПоСчетуХозрасчетный",
+                     "Report.ОборотноСальдоваяВедомостьПоСчетуНалоговый",
                      "Report.КарточкаСчета", "Report.УниверсальныйОтчетПоМетаданным", "DataProcessor.КонсольОтчетов"):
             self.assertNotIn("Use", rights(name))
         self.assertNotIn("View", rights("AccountingRegister.Хозрасчетный"))
@@ -129,6 +135,64 @@ class WarehouseAccess(unittest.TestCase):
         self.assertLess(query.index("ПроверитьДоступКОстаткам"), query.index("Запрос.Выполнить"))
         self.assertIn("Субконто2 = &Склад", query)
         self.assertIn("НоменклатураСкладськіЛіміти.Склад = &Склад", query)
+
+    def test_account_report_parameters(self):
+        params = {p.findtext("{*}name"): p for p in ACCOUNT_SCHEMA.findall("{*}parameter")}
+        for name in ("БезОграниченияПоСкладам", READ):
+            self.assertEqual(params[name].findtext("{*}useRestriction"), "true")
+        self.assertEqual(params["БезОграниченияПоСкладам"].findtext("{*}value"), "false")
+        self.assertEqual(params[READ].findtext("{*}valueListAllowed"), "true")
+        self.assertEqual(params[READ].findtext("{*}value"), "Справочник.Склады.ПустаяСсылка")
+        module = (ACCOUNT_REPORT / "Ext/ObjectModule.bsl").read_text()
+        output = module.split("Процедура СформироватьОтчет(")[1].split("КонецПроцедуры")[0]
+        self.assertIn("ОграниченПоСкладам = НастройкаПравДоступа.ОграниченПоСкладам()", output)
+        self.assertIn("ПараметрыСеанса.ДоступныеСклады.Количество() = 0", output)
+        setup = output.index("УстановитьДоступКСкладам(НастройкаКомпоновкиДанных.ПараметрыДанных")
+        self.assertLess(output.index("КомпоновщикНастроек.ЗагрузитьНастройки"), setup)
+        self.assertLess(setup, output.index("СтандартныеОтчеты.ВывестиОтчет"))
+        self.assertIn('УстановитьЗначениеПараметра("БезОграниченияПоСкладам", НЕ ОграниченПоСкладам)', module)
+        self.assertIn("Для Каждого Склад Из ПараметрыСеанса.ДоступныеСклады Цикл", module)
+        self.assertIn('УстановитьЗначениеПараметра("ДоступныеСклады", Склады)', module)
+
+    def test_account_report_drilldown(self):
+        common = Path("CommonModules/СтандартныеОтчеты/Ext/Module.bsl").read_text()
+        drilldown = common.split("Процедура ОбработкаРасшифровкиСтандартногоОтчета(")[1].split("КонецПроцедуры")[0]
+        card = drilldown.split("Если ФормироватьКарточкуСчета Тогда")[1].split("Отчеты.КарточкаСчета.ПолучитьФорму")[0]
+        self.assertIn('Если НЕ ПравоДоступа("Использование", Метаданные.Отчеты.КарточкаСчета)', card)
+        self.assertIn("Возврат;", card)
+
+    def test_account_report_totals(self):
+        # Беремо умову віртуальної таблиці до застосування користувацьких відборів СКД.
+        queries = [ds.findtext("{*}query") for ds in ACCOUNT_SCHEMA.findall("{*}dataSet")]
+        query, = [q for q in queries if q and "РегистрБухгалтерии." in q]
+        self.assertTrue(query.startswith("ВЫБРАТЬ РАЗРЕШЕННЫЕ"))
+        self.assertEqual(restriction("AccountingRegister.Хозрасчетный", "Read"),
+                         '#ОсновноеУсловиеЧтение("Организация")')
+        condition = " ".join(query.split()).split("Счет В ИЕРАРХИИ (&Счет), ,")[1].split("{(Валюта)")[0]
+        # Виконуємо фактичний булевий вираз на тестових рядках замість імітації звіту 1С.
+        sql = condition.replace("&БезОграниченияПоСкладам", ":all_wh").replace(" ИЛИ ", " OR ")
+        sql = sql.replace(" И ", " AND ").replace(" В (&ДоступныеСклады)", " IN (SELECT wh FROM grants)")
+        sql = sql.replace("ЗНАЧЕНИЕ(Справочник.Склады.ПустаяСсылка)", "''")
+        db = sqlite3.connect(":memory:")
+        self.addCleanup(db.close)
+        db.execute("CREATE TABLE grants (wh TEXT)")
+        db.execute("CREATE TABLE balances (Субконто1, Субконто2, Субконто3, amount)")
+        db.executemany("INSERT INTO balances VALUES (?,?,?,?)", [
+            ("A", None, None, 1), ("товар", "B", None, 2), ("товар", "партія", "A", 4),
+            ("товар", "C", None, 8), ("товар", "", None, 16), ("товар", None, None, 32)])
+        for warehouses, unrestricted, total in [
+                (["A", "B"], False, 7), (["A"], False, 5), (["B"], False, 2),
+                ([], False, 0), ([""], False, 0), ([], True, 63)]:
+            db.execute("DELETE FROM grants")
+            db.executemany("INSERT INTO grants VALUES (?)", [(wh,) for wh in warehouses])
+            actual, = db.execute("SELECT COALESCE(SUM(amount),0) FROM balances WHERE " + sql,
+                                 {"all_wh": unrestricted}).fetchone()
+            self.assertEqual(actual, total, (warehouses, unrestricted))
+            if not unrestricted:
+                # Збережений відбір за недоступним складом звужує весь вираз, включно з першою позицією.
+                rows, = db.execute("SELECT COUNT(*) FROM balances WHERE " + sql + " AND Субконто2 = 'C'",
+                                   {"all_wh": False}).fetchone()
+                self.assertEqual(rows, 0)
 
 
 if __name__ == "__main__":

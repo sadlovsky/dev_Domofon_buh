@@ -2112,7 +2112,13 @@
 	Показатель,
 	Период}
 ИЗ
-	РегистрБухгалтерии.Хозрасчетный.ОстаткиИОбороты({(&amp;НачалоПериода)}, {(&amp;КонецПериода)}, Месяц {(&amp;Периодичность)}, , Счет В ИЕРАРХИИ (&amp;Счет), , {(Валюта) КАК Валюта, (НалоговоеНазначение) КАК НалоговоеНазначение, (Субконто1).* КАК Субконто1, (Субконто2).* КАК Субконто2, (Субконто3).* КАК Субконто3, (Организация).* КАК Организация}) КАК ОстаткиИОбороты
+	РегистрБухгалтерии.Хозрасчетный.ОстаткиИОбороты(
+		{(&amp;НачалоПериода)}, {(&amp;КонецПериода)}, Месяц {(&amp;Периодичность)}, , Счет В ИЕРАРХИИ (&amp;Счет), ,
+		(&amp;БезОграниченияПоСкладам
+			ИЛИ (Субконто1 В (&amp;ДоступныеСклады) И Субконто1 &lt;&gt; ЗНАЧЕНИЕ(Справочник.Склады.ПустаяСсылка))
+			ИЛИ (Субконто2 В (&amp;ДоступныеСклады) И Субконто2 &lt;&gt; ЗНАЧЕНИЕ(Справочник.Склады.ПустаяСсылка))
+			ИЛИ (Субконто3 В (&amp;ДоступныеСклады) И Субконто3 &lt;&gt; ЗНАЧЕНИЕ(Справочник.Склады.ПустаяСсылка)))
+		{(Валюта) КАК Валюта, (НалоговоеНазначение) КАК НалоговоеНазначение, (Субконто1).* КАК Субконто1, (Субконто2).* КАК Субконто2, (Субконто3).* КАК Субконто3, (Организация).* КАК Организация}) КАК ОстаткиИОбороты
 {ГДЕ
 	ОстаткиИОбороты.Счет.*,
 	ОстаткиИОбороты.Субконто1.*,
@@ -3884,6 +3890,43 @@
 		<dataPath>Показатели.КонтрольРазвернутый</dataPath>
 		<expression>Показатели.КонтрольРазвернутый</expression>
 	</totalField>
+	<parameter>
+		<name>БезОграниченияПоСкладам</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Без ограничения по складам</v8:content>
+			</v8:item>
+			<v8:item>
+				<v8:lang>uk</v8:lang>
+				<v8:content>Без обмеження за складами</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:boolean</v8:Type>
+		</valueType>
+		<value xsi:type="xs:boolean">false</value>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ДоступныеСклады</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Доступные склады</v8:content>
+			</v8:item>
+			<v8:item>
+				<v8:lang>uk</v8:lang>
+				<v8:content>Доступні склади</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.Склады</v8:Type>
+		</valueType>
+		<value xsi:type="dcscor:DesignTimeValue">Справочник.Склады.ПустаяСсылка</value>
+		<useRestriction>true</useRestriction>
+		<valueListAllowed>true</valueListAllowed>
+	</parameter>
 	<parameter>
 		<name>ПоСубсчетам</name>
 		<title xsi:type="v8:LocalStringType">
